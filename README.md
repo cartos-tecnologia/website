@@ -25,6 +25,7 @@ assets/
   map-itirapina.svg regional map demo
   sp-locator.svg    São Paulo locator inset
   favicon.svg
+  sources/          institution logos (sus, sinan, datasus, ibge, cnes) for the sources marquee
 ```
 
 Map assets come from the IBGE Malhas API. Details in `assets/README.md`.
