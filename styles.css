@@ -696,12 +696,6 @@ p {
   line-height: 1;
 }
 
-.report-code {
-  color: var(--ink);
-  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  font-size: 0.86em;
-}
-
 .report-body p.report-check {
   display: inline-block;
   margin: 16px 0 0;
