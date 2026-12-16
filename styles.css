@@ -390,17 +390,8 @@ p {
   text-align: right;
 }
 
-.demo-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
-  align-items: stretch;
-  gap: 24px;
-}
-
-.map-card {
-  display: flex;
-  flex-direction: column;
-  margin: 0;
+.demo-stage {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -408,53 +399,10 @@ p {
   box-shadow: 0 34px 64px -52px rgba(23, 35, 27, 0.8);
 }
 
-.map-toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 14px 18px;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.82rem;
-}
-
-.map-location {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.map-location svg {
-  width: 14px;
-  height: 14px;
-  color: var(--accent);
-}
-
-.map-location strong {
-  font-weight: 600;
-}
-
-.map-location span {
-  color: var(--muted);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-}
-
-.map-tag {
-  padding: 4px 8px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: var(--muted);
-  font-size: 0.58rem;
-  font-weight: 500;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-}
-
-.map-canvas {
+.demo-map {
   position: relative;
-  flex: none;
-  aspect-ratio: 4 / 3;
+  margin: 0;
+  aspect-ratio: 2.3 / 1.25;
   overflow: hidden;
   background: var(--map-bg);
 }
@@ -465,7 +413,7 @@ p {
   object-fit: cover;
 }
 
-.map-canvas::after {
+.demo-map::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -488,29 +436,29 @@ p {
 }
 
 .map-place--saocarlos {
-  top: 15%;
-  left: 45%;
+  top: 16.4%;
+  left: 30.5%;
 }
 
 .map-place--brotas {
   top: 50%;
-  left: 33%;
+  left: 22.2%;
 }
 
 .map-place--rioclaro {
-  top: 59%;
-  left: 64%;
+  top: 58.6%;
+  left: 43.7%;
 }
 
 .map-place--saopedro {
-  top: 72%;
-  left: 44%;
+  top: 71.1%;
+  left: 29.8%;
 }
 
 .map-marker {
   position: absolute;
   top: 50%;
-  left: 50%;
+  left: 34%;
   z-index: 3;
   transform: translate(-50%, -50%);
 }
@@ -568,67 +516,19 @@ p {
   text-transform: uppercase;
 }
 
-.map-zoom {
-  position: absolute;
-  right: 14px;
-  bottom: 14px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: rgba(251, 249, 243, 0.94);
-  box-shadow: 0 8px 20px -14px rgba(23, 35, 27, 0.8);
-}
-
-.map-zoom span {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  color: #465147;
-  font-size: 0.85rem;
-}
-
-.map-zoom span + span {
-  border-top: 1px solid var(--line);
-}
-
-.map-caption {
-  display: flex;
-  justify-content: space-between;
-  gap: 18px;
-  padding: 10px 16px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.64rem;
-  line-height: 1.4;
-}
-
 /* Report preview */
 
-.report-card {
-  position: relative;
+.report-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
   display: flex;
   flex-direction: column;
-  min-height: 100%;
-  padding: 28px 30px 24px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--paper-raised);
-  box-shadow: 0 34px 64px -56px rgba(23, 35, 27, 0.7);
-}
-
-.report-card::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  right: 30px;
-  left: 30px;
-  height: 3px;
-  border-radius: 0 0 3px 3px;
-  background: var(--accent);
+  width: min(50%, 540px);
+  padding: 38px 38px 30px 138px;
+  background: linear-gradient(90deg, rgba(251, 249, 243, 0) 0%, rgba(251, 249, 243, 0.4) 8%, rgba(251, 249, 243, 0.88) 20%, rgba(251, 249, 243, 0.97) 32%, var(--paper-raised) 48%);
 }
 
 .report-top {
@@ -655,7 +555,7 @@ p {
   white-space: nowrap;
 }
 
-.report-card h2 {
+.report-overlay h2 {
   margin: 24px 0 7px;
   font-family: var(--serif);
   font-size: 2rem;
@@ -1206,20 +1106,12 @@ p {
     max-width: 390px;
   }
 
-  .demo-grid {
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  .report-overlay {
+    width: min(54%, 500px);
+    padding: 30px 28px 26px 110px;
   }
 
-  .report-card {
-    padding: 26px 26px 22px;
-  }
-
-  .report-card::before {
-    right: 26px;
-    left: 26px;
-  }
-
-  .report-card h2 {
+  .report-overlay h2 {
     font-size: 1.75rem;
   }
 
@@ -1256,16 +1148,28 @@ p {
     margin-top: 52px;
   }
 
-  .demo-grid {
-    grid-template-columns: 1fr;
+  .demo-stage {
+    display: flex;
+    flex-direction: column;
   }
 
-  .map-canvas {
-    aspect-ratio: 4 / 3;
+  .demo-map {
+    aspect-ratio: 3 / 2;
   }
 
-  .report-card {
-    min-height: 0;
+  .demo-map .map-image {
+    object-position: 36% center;
+  }
+
+  .report-overlay {
+    position: static;
+    width: 100%;
+    padding: 32px 30px 28px;
+    background: var(--paper-raised);
+  }
+
+  .report-overlay h2 {
+    font-size: 2rem;
   }
 
   .report-body {
@@ -1420,7 +1324,7 @@ p {
   }
 
   .map-place {
-    font-size: 0.52rem;
+    display: none;
   }
 
   .map-inset {
@@ -1525,16 +1429,6 @@ p {
     gap: 18px;
   }
 
-  .map-toolbar {
-    padding: 12px 14px;
-  }
-
-  .map-caption {
-    flex-direction: column;
-    gap: 3px;
-    padding: 9px 14px;
-  }
-
   .map-inset {
     bottom: 10px;
     left: 10px;
@@ -1542,27 +1436,8 @@ p {
     padding: 5px 5px 4px;
   }
 
-  .map-zoom {
-    right: 10px;
-    bottom: 10px;
-  }
-
-  .map-zoom span {
-    width: 28px;
-    height: 28px;
-  }
-
-  .map-place--rioclaro {
-    display: none;
-  }
-
-  .report-card {
+  .report-overlay {
     padding: 24px 22px 20px;
-  }
-
-  .report-card::before {
-    right: 22px;
-    left: 22px;
   }
 
   .report-top {
@@ -1570,7 +1445,7 @@ p {
     gap: 10px;
   }
 
-  .report-card h2 {
+  .report-overlay h2 {
     font-size: 1.65rem;
   }
 
