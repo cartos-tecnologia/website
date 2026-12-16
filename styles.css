@@ -148,6 +148,7 @@ p {
   color: var(--muted);
   font-size: 0.86rem;
   font-weight: 500;
+  white-space: nowrap;
   transition: color 0.15s ease;
 }
 
@@ -1069,6 +1070,18 @@ p {
 }
 
 @media (max-width: 920px) {
+  .header-inner {
+    gap: 22px;
+  }
+
+  .site-nav {
+    gap: 18px;
+  }
+
+  .site-nav a {
+    font-size: 0.78rem;
+  }
+
   .hero {
     padding-top: 64px;
   }
@@ -1185,6 +1198,12 @@ p {
 
   .contact-form {
     max-width: 620px;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 860px) {
+  .header-cta {
+    display: none;
   }
 }
 
