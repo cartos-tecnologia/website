@@ -78,8 +78,8 @@
           <p class="demo-note">Exemplo com limites reais do IBGE. O texto do relatório é ilustrativo.</p>
         </div>
 
-        <div class="demo-stage">
-          <figure class="demo-map">
+        <div class="demo-map">
+          <div class="map-visual">
             <img class="map-image" src="assets/map-itirapina.svg" alt="Mapa dos municípios ao redor de Itirapina, no interior de São Paulo, com Itirapina destacada em laranja.">
 
             <span class="map-place map-place--saocarlos">São Carlos</span>
@@ -95,7 +95,12 @@
               <img src="assets/sp-locator.svg" alt="Estado de São Paulo com Itirapina destacada">
               <figcaption>São Paulo</figcaption>
             </figure>
-          </figure>
+
+            <svg class="map-connector" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="38" y1="49" x2="61.5" y2="19"></line>
+            </svg>
+            <span class="map-connector-dot" aria-hidden="true"></span>
+          </div>
 
           <article class="report-overlay" aria-label="Prévia de uma seção do mapa de saúde">
             <div class="report-top">
