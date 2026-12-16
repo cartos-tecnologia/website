@@ -28,6 +28,7 @@ assets/
   sp-locator.svg    São Paulo locator inset
   favicon.svg
   apple-touch-icon-180.png
+  og-image.png      Open Graph image 1200x630
   sources/          institution logos (sus, sinan, datasus, ibge, cnes) for the sources marquee
 ```
 
