@@ -1114,6 +1114,13 @@ p {
     grid-template-columns: 1fr;
   }
 
+  .map-card,
+  .report-card {
+    width: 100%;
+    max-width: 620px;
+    margin-inline: auto;
+  }
+
   .map-visual {
     flex: none;
     aspect-ratio: 1.10 / 1.20;
