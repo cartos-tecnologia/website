@@ -398,6 +398,7 @@ p {
 }
 
 .demo-grid {
+  --radius: 10px;
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: stretch;
@@ -482,7 +483,7 @@ p {
 .report-tabs {
   position: absolute;
   top: 0;
-  left: 22px;
+  left: 0;
   z-index: 4;
   display: flex;
   align-items: flex-end;
@@ -555,6 +556,7 @@ p {
   padding: 34px 34px 28px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
+  border-top-left-radius: 0;
   background: var(--paper-raised);
   box-shadow: 0 34px 64px -56px rgba(23, 35, 27, 0.7);
   visibility: hidden;
@@ -1693,7 +1695,6 @@ p {
 
 @media (max-width: 480px) {
   .report-tabs {
-    left: 14px;
     gap: 4px;
   }
 
