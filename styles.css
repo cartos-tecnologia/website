@@ -584,7 +584,7 @@ p {
   padding: 16px 0;
   border: 1px solid var(--line);
   border-left: 0;
-  border-radius: 0 14px 14px 0;
+  border-radius: 0 var(--radius) var(--radius) 0;
   background: var(--paper-raised);
   color: var(--forest);
   font-size: 0.62rem;
