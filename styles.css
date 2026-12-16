@@ -476,6 +476,57 @@ p {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 34px;
+  padding-top: 34px;
+}
+
+.report-tabs {
+  position: absolute;
+  top: 0;
+  left: 22px;
+  z-index: 4;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 35px;
+}
+
+.report-tab {
+  display: inline-flex;
+  align-items: center;
+  height: 31px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  background: #ece7da;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.report-tab:hover {
+  color: var(--ink);
+}
+
+#card-s1:checked ~ .report-tabs .report-tab--s1,
+#card-s1-src:checked ~ .report-tabs .report-tab--s1,
+#card-s2:checked ~ .report-tabs .report-tab--s2,
+#card-s2-src:checked ~ .report-tabs .report-tab--s2 {
+  height: 35px;
+  margin-bottom: -1px;
+  background: var(--paper-raised);
+  color: var(--ink);
+}
+
+#card-s1:checked:focus-visible ~ .report-tabs .report-tab--s1,
+#card-s1-src:checked:focus-visible ~ .report-tabs .report-tab--s1,
+#card-s2:checked:focus-visible ~ .report-tabs .report-tab--s2,
+#card-s2-src:checked:focus-visible ~ .report-tabs .report-tab--s2 {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .report-switch {
@@ -515,7 +566,7 @@ p {
 
 .report-peek {
   position: absolute;
-  top: 68px;
+  top: 102px;
   right: 0;
   z-index: 3;
   display: none;
@@ -548,13 +599,16 @@ p {
 }
 
 @media (min-width: 1141px) {
+  .map-card {
+    margin-top: 34px;
+  }
+
   .report-card .report-peek {
     display: flex;
   }
 }
 
-.report-switch:focus-visible ~ .report-card .report-peek,
-.report-switch:focus-visible ~ .report-card .report-pager {
+.report-switch:focus-visible ~ .report-card .report-peek {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -785,27 +839,6 @@ p {
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-}
-
-.report-pager {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 6px 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  color: var(--forest);
-  font-size: 0.66rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  line-height: 1.3;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.report-pager:hover {
-  border-color: var(--forest);
-  background: rgba(31, 59, 43, 0.05);
 }
 
 .report-link {
@@ -1641,6 +1674,16 @@ p {
 }
 
 @media (max-width: 480px) {
+  .report-tabs {
+    left: 14px;
+    gap: 4px;
+  }
+
+  .report-tab {
+    padding: 0 10px;
+    font-size: 0.62rem;
+  }
+
   .header-cta {
     padding: 9px 13px;
     font-size: 0.74rem;
