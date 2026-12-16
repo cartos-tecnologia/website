@@ -1110,8 +1110,21 @@ p {
     padding-bottom: 26px;
   }
 
+  .demo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-visual {
+    flex: none;
+    aspect-ratio: 1.10 / 1.20;
+  }
+
   .report-card h2 {
-    font-size: 1.7rem;
+    font-size: 1.9rem;
+  }
+
+  .report-body {
+    max-width: 620px;
   }
 
   .section-head {
@@ -1157,23 +1170,6 @@ p {
 
   .source-bar {
     margin-top: 52px;
-  }
-
-  .demo-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .map-visual {
-    flex: none;
-    aspect-ratio: 1.10 / 1.20;
-  }
-
-  .report-card h2 {
-    font-size: 1.9rem;
-  }
-
-  .report-body {
-    max-width: 620px;
   }
 
   .feature-grid {
