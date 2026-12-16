@@ -389,7 +389,7 @@ p {
 }
 
 .demo-note {
-  max-width: 330px;
+  max-width: 360px;
   margin: 0 0 3px;
   color: var(--muted);
   font-size: 0.76rem;
