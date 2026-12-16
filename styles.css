@@ -393,13 +393,14 @@ p {
 .demo-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
-  align-items: start;
+  align-items: stretch;
   gap: 28px;
 }
 
 .map-card {
   position: relative;
-  z-index: 2;
+  display: flex;
+  flex-direction: column;
   margin: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -409,7 +410,8 @@ p {
 
 .map-visual {
   position: relative;
-  aspect-ratio: 1.10 / 0.5565;
+  flex: 1;
+  min-height: 300px;
   border-radius: calc(var(--radius) - 1px);
   background: var(--map-bg);
 }
@@ -419,6 +421,7 @@ p {
   height: 100%;
   border-radius: inherit;
   object-fit: cover;
+  object-position: center;
 }
 
 .map-visual::after {
@@ -428,71 +431,6 @@ p {
   z-index: 1;
   box-shadow: inset 0 0 0 1px rgba(23, 35, 27, 0.04);
   pointer-events: none;
-}
-
-.map-place {
-  position: absolute;
-  z-index: 2;
-  color: #5b665b;
-  font-size: 0.58rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  text-shadow: 0 1px 0 rgba(238, 241, 232, 0.9);
-  transform: translate(-50%, -50%);
-}
-
-.map-place--saocarlos {
-  top: 9%;
-  left: 35.9%;
-}
-
-.map-place--brotas {
-  top: 39.2%;
-  left: 15.5%;
-}
-
-.map-place--rioclaro {
-  top: 58.4%;
-  left: 62.4%;
-}
-
-.map-place--saopedro {
-  top: 87.3%;
-  left: 33.5%;
-}
-
-.map-marker {
-  position: absolute;
-  top: 39.6%;
-  left: 42.5%;
-  z-index: 3;
-  transform: translate(-50%, -50%);
-}
-
-.map-marker-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 10px;
-  border: 1px solid rgba(122, 58, 19, 0.38);
-  border-radius: 999px;
-  background: #fffdf8;
-  box-shadow: 0 5px 14px rgba(23, 35, 27, 0.16);
-  color: var(--ink);
-  font-size: 0.68rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.map-marker-label::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  flex: none;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 .map-inset {
@@ -522,38 +460,6 @@ p {
   letter-spacing: 0.12em;
   text-align: center;
   text-transform: uppercase;
-}
-
-.map-connector {
-  position: absolute;
-  inset: 0;
-  z-index: 6;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  pointer-events: none;
-}
-
-.map-connector line {
-  stroke: var(--accent);
-  stroke-width: 1.2;
-  stroke-linecap: round;
-  opacity: 0.7;
-  vector-effect: non-scaling-stroke;
-}
-
-.map-connector-dot {
-  position: absolute;
-  top: 38.6%;
-  left: 48.5%;
-  z-index: 6;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(201, 106, 46, 0.16);
-  pointer-events: none;
-  transform: translate(-50%, -50%);
 }
 
 /* Report preview */
@@ -1190,16 +1096,8 @@ p {
   }
 
   .map-visual {
-    aspect-ratio: 3 / 2;
-  }
-
-  .map-visual .map-image {
-    object-position: 36% center;
-  }
-
-  .map-connector,
-  .map-connector-dot {
-    display: none;
+    flex: none;
+    aspect-ratio: 1.10 / 1.20;
   }
 
   .report-card h2 {
@@ -1357,11 +1255,7 @@ p {
     text-align: left;
   }
 
-  .map-place {
-    display: none;
-  }
-
-  .map-inset {
+    .map-inset {
     width: 102px;
   }
 
