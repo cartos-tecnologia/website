@@ -39,7 +39,7 @@ python3 -m http.server 8000
 ## Mockup notes
 
 - The map demo is static. It has no live data or interactivity.
-- The report text is lorem ipsum.
+- The report preview uses real Itirapina data: SINASC/DATASUS (2022) and IBGE.
 - The contact form has no backend yet. Its action is `#`.
 - `contato@cartografo.com.br` is a placeholder address.
 - IBM Plex Sans and IBM Plex Serif load from Google Fonts, with system fallbacks.
