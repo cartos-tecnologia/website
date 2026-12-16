@@ -7,6 +7,7 @@ Audience: Organizações Sociais de Saúde, public health officials, private hea
 ## Stack
 
 - Plain HTML + CSS, no build step
+- Index page has a tiny inline scroll-spy script for the nav highlight; the demo card swap is CSS-only and works with JS disabled
 - Content in Brazilian Portuguese (pt-BR)
 
 ## Pages

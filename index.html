@@ -70,8 +70,8 @@
       </div>
     </section>
 
-    <section class="demo" id="demonstracao" aria-labelledby="demo-title">
-      <div class="container">
+    <section class="demo" aria-labelledby="demo-title">
+      <div class="container" id="demonstracao">
         <div class="section-bar">
           <div>
             <p class="eyebrow">Demonstração</p>
@@ -101,7 +101,7 @@
             <article class="report-card report-card--s1" aria-label="Prévia de uma seção do mapa de saúde">
               <div class="report-top">
                 <span class="report-kicker">Mapa de saúde · Itirapina (3523602), SP</span>
-                <span class="report-page">01 / 07</span>
+                <span class="report-page">01 / 02</span>
                 <label class="report-top-switch" for="card-s1-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
               </div>
 
@@ -173,7 +173,7 @@
             <article class="report-card report-card--s2" aria-label="Prévia de uma seção do mapa de saúde">
               <div class="report-top">
                 <span class="report-kicker">Nascidos vivos · Itirapina (3523602), SP</span>
-                <span class="report-page">02 / 07</span>
+                <span class="report-page">02 / 02</span>
                 <label class="report-top-switch" for="card-s2-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
               </div>
 
@@ -252,8 +252,8 @@
       </div>
     </section>
 
-    <section class="features" id="produto" aria-labelledby="features-title">
-      <div class="container">
+    <section class="features" aria-labelledby="features-title">
+      <div class="container" id="produto">
         <div class="section-head">
           <div>
             <p class="eyebrow">Conteúdo</p>
@@ -290,8 +290,8 @@
       </div>
     </section>
 
-    <section class="how" id="como-funciona" aria-labelledby="how-title">
-      <div class="container">
+    <section class="how" aria-labelledby="how-title">
+      <div class="container" id="como-funciona">
         <div class="section-head">
           <div>
             <p class="eyebrow">Como funciona</p>
@@ -365,5 +365,42 @@
       <span>Fontes: IBGE, DATASUS</span>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var nav = document.querySelector('.site-nav');
+      if (!nav) return;
+      var links = nav.querySelectorAll('a[href^="#"]');
+      var sections = [];
+      for (var i = 0; i < links.length; i++) {
+        var el = document.getElementById(links[i].getAttribute('href').slice(1));
+        if (el) sections.push({ link: links[i], el: el });
+      }
+      if (!sections.length) return;
+      var header = document.querySelector('.site-header');
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = (header ? header.getBoundingClientRect().height : 0) + 32;
+        var current = null;
+        for (var i = 0; i < sections.length; i++) {
+          if (sections[i].el.getBoundingClientRect().top <= line) current = sections[i];
+        }
+        for (var j = 0; j < sections.length; j++) {
+          if (sections[j] === current) sections[j].link.setAttribute('aria-current', 'location');
+          else sections[j].link.removeAttribute('aria-current');
+        }
+      }
+      function onScroll() {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(update);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      update();
+    })();
+  </script>
 </body>
 </html>

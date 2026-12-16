@@ -24,7 +24,13 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 77px;
+}
+
+#demonstracao,
+#produto,
+#como-funciona {
+  scroll-margin-top: 16px;
 }
 
 body {
@@ -166,12 +172,12 @@ p {
 }
 
 .site-nav a:hover,
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
   color: var(--ink);
 }
 
 .site-nav a:hover::after,
-.site-nav a[aria-current="page"]::after {
+.site-nav a[aria-current]::after {
   transform: scaleX(1);
 }
 
@@ -393,13 +399,14 @@ p {
 
 .demo-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: stretch;
   gap: 28px;
 }
 
 .map-card {
   position: relative;
+  align-self: start;
   display: flex;
   flex-direction: column;
   margin: 0;
@@ -633,7 +640,7 @@ p {
 }
 
 .report-figure {
-  max-width: 460px;
+  max-width: 540px;
   margin: 20px 0 18px;
 }
 
@@ -1473,6 +1480,10 @@ p {
 }
 
 @media (max-width: 720px) {
+  html {
+    scroll-padding-top: 67px;
+  }
+
   .container {
     width: min(var(--container), calc(100% - 36px));
   }
