@@ -522,7 +522,7 @@ p {
   z-index: 4;
   display: flex;
   align-items: flex-end;
-  gap: 5px;
+  gap: 2px;
   height: 35px;
 }
 
@@ -1776,10 +1776,6 @@ p {
 }
 
 @media (max-width: 480px) {
-  .report-tabs {
-    gap: 4px;
-  }
-
   .report-tab {
     padding: 0 10px;
     font-size: 0.62rem;
