@@ -487,7 +487,7 @@ p {
 .report-stack {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 34px;
+  grid-template-columns: minmax(0, 1fr);
   padding-top: 34px;
 }
 
@@ -583,57 +583,13 @@ p {
   visibility: visible;
 }
 
-.report-peek {
-  position: absolute;
-  top: 102px;
-  right: 0;
-  z-index: 3;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  padding: 16px 0;
-  border: 1px solid var(--cg-line);
-  border-left: 0;
-  border-radius: 0 var(--radius) var(--radius) 0;
-  background: var(--cg-surface);
-  color: var(--cg-primary);
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  font-weight: 400;
-  letter-spacing: 0.08em;
-  line-height: 1;
-  text-transform: uppercase;
-  writing-mode: vertical-rl;
-  cursor: pointer;
-}
-
-.report-peek span {
-  display: inline-block;
-  line-height: 1;
-  writing-mode: horizontal-tb;
-}
-
-.report-peek:hover {
-  color: var(--cg-primary-dark);
-}
-
 @media (min-width: 1141px) {
   .map-card {
     margin-top: 34px;
   }
-
-  .report-card .report-peek {
-    display: flex;
-  }
 }
 
-.report-switch:focus-visible ~ .report-card .report-peek {
-  outline: 2px solid var(--cg-primary);
-  outline-offset: 2px;
-}
-
-.report-switch:focus-visible ~ .report-card .report-top-switch {
+.report-switch:focus-visible ~ .report-card .report-flip {
   outline: 2px solid var(--cg-primary);
   outline-offset: 3px;
 }
@@ -662,20 +618,6 @@ p {
 .report-page {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-}
-
-.report-top-switch {
-  display: none;
-  margin-left: auto;
-  color: var(--cg-primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.report-top-switch:hover {
-  color: var(--cg-primary-dark);
 }
 
 .report-card h2 {
@@ -934,6 +876,32 @@ p {
 
 .report-link:hover {
   color: var(--cg-primary-dark);
+}
+
+.report-flip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 11px 16px;
+  border: 1px solid var(--cg-primary);
+  border-radius: 999px;
+  background: var(--cg-paper);
+  color: var(--cg-primary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.report-flip:hover {
+  border-color: var(--cg-primary);
+  background: var(--cg-primary);
+  color: var(--cg-surface);
 }
 
 /* Features */
@@ -1421,10 +1389,6 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .report-stack {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .map-card,
   .report-stack {
     width: 100%;
@@ -1443,10 +1407,6 @@ p {
 
   .report-page {
     display: none;
-  }
-
-  .report-top-switch {
-    display: inline;
   }
 }
 
