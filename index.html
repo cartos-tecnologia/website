@@ -108,7 +108,7 @@
             <input class="report-switch" type="radio" name="report-card" id="card-s1-src" aria-label="Fontes da seção 1">
             <input class="report-switch" type="radio" name="report-card" id="card-s2" aria-label="Seção 2: Nascidos vivos em queda">
             <input class="report-switch" type="radio" name="report-card" id="card-s2-src" aria-label="Fontes da seção 2">
-            <input class="report-switch" type="radio" name="report-card" id="card-s3" aria-label="Seção 3: Dengue em 2024: 1.255 notificações">
+            <input class="report-switch" type="radio" name="report-card" id="card-s3" aria-label="Seção 3: Dengue: 2015 e 2024, duas ondas">
             <input class="report-switch" type="radio" name="report-card" id="card-s3-src" aria-label="Fontes da seção 3">
 
             <div class="report-tabs">
@@ -274,31 +274,43 @@
                 <label class="report-top-switch" for="card-s3-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
               </div>
 
-              <h2>Dengue em 2024: 1.255 notificações</h2>
+              <h2>Dengue: 2015 e 2024, duas ondas</h2>
 
               <div class="report-body">
-                <p>Em 2024, Itirapina registrou 1.255 notificações de dengue, quase o dobro de 2015 (707) e o maior valor desde 2013. Os casos se concentraram entre março e junho, com pico de 146 na semana epidemiológica 20.</p>
+                <p>Em 2024, Itirapina registrou 1.255 notificações de dengue, quase o dobro de 2015 (707). A onda de 2024 veio mais tarde e mais alta: o pico foi em maio (SE 20, 146 notificações), contra março em 2015 (SE 10, 73).</p>
 
                 <figure class="report-figure">
-                  <svg viewBox="0 0 360 160" role="img" aria-label="Curva semanal de notificações de dengue de residentes em Itirapina em 2024: pico de 146 notificações na semana epidemiológica 20, entre março e junho, com valores baixos no restante do ano.">
+                  <svg viewBox="0 0 360 160" role="img" aria-label="Curvas semanais de notificações de dengue de residentes em Itirapina em 2015, 2024 e 2025, semanas epidemiológicas 1 a 53: pico de 146 em 2024 (SE 20), 73 em 2015 (SE 10) e 36 em 2025 (SE 17).">
                     <line class="rf-grid" x1="32" y1="14.0" x2="348" y2="14.0"/>
                     <line class="rf-grid" x1="32" y1="52.7" x2="348" y2="52.7"/>
                     <line class="rf-grid" x1="32" y1="91.3" x2="348" y2="91.3"/>
                     <line class="rf-grid" x1="32" y1="130.0" x2="348" y2="130.0"/>
-                    <path class="rf-area" d="M32,130 L32.0,130.0 L38.1,128.5 L44.2,130.0 L50.2,130.0 L56.3,130.0 L62.4,129.2 L68.5,129.2 L74.5,126.1 L80.6,116.1 L86.7,122.3 L92.8,109.9 L98.8,102.2 L104.9,95.2 L111.0,87.5 L117.1,53.4 L123.2,58.1 L129.2,46.5 L135.3,48.0 L141.4,38.7 L147.5,17.1 L153.5,82.8 L159.6,76.6 L165.7,76.6 L171.8,91.3 L177.8,73.5 L183.9,113.8 L190.0,123.0 L196.1,125.4 L202.2,127.7 L208.2,130.0 L214.3,127.7 L220.4,128.5 L226.5,124.6 L232.5,126.9 L238.6,130.0 L244.7,128.5 L250.8,129.2 L256.8,128.5 L262.9,129.2 L269.0,130.0 L275.1,129.2 L281.2,130.0 L287.2,129.2 L293.3,130.0 L299.4,130.0 L305.5,130.0 L311.5,130.0 L317.6,130.0 L323.7,130.0 L329.8,130.0 L335.8,129.2 L341.9,130.0 L348.0,130.0 L348,130 Z"/>
-                    <polyline class="rf-line" points="32.0,130.0 38.1,128.5 44.2,130.0 50.2,130.0 56.3,130.0 62.4,129.2 68.5,129.2 74.5,126.1 80.6,116.1 86.7,122.3 92.8,109.9 98.8,102.2 104.9,95.2 111.0,87.5 117.1,53.4 123.2,58.1 129.2,46.5 135.3,48.0 141.4,38.7 147.5,17.1 153.5,82.8 159.6,76.6 165.7,76.6 171.8,91.3 177.8,73.5 183.9,113.8 190.0,123.0 196.1,125.4 202.2,127.7 208.2,130.0 214.3,127.7 220.4,128.5 226.5,124.6 232.5,126.9 238.6,130.0 244.7,128.5 250.8,129.2 256.8,128.5 262.9,129.2 269.0,130.0 275.1,129.2 281.2,130.0 287.2,129.2 293.3,130.0 299.4,130.0 305.5,130.0 311.5,130.0 317.6,130.0 323.7,130.0 329.8,130.0 335.8,129.2 341.9,130.0 348.0,130.0"/>
-                    <circle class="rf-dot--hl" cx="147.5" cy="17.1" r="2.8"/>
-                    <text class="rf-callout" x="156" y="30">146 · SE 20 (maio)</text>
+                    <g class="rf-legend">
+                      <line class="rf-swatch rf-swatch--past" x1="32" y1="6.5" x2="44" y2="6.5"/>
+                      <text class="rf-legend-label" x="48" y="9.5">2015</text>
+                      <line class="rf-swatch rf-swatch--now" x1="76" y1="6.5" x2="88" y2="6.5"/>
+                      <text class="rf-legend-label" x="92" y="9.5">2024</text>
+                      <line class="rf-swatch rf-swatch--next" x1="120" y1="6.5" x2="132" y2="6.5"/>
+                      <text class="rf-legend-label" x="136" y="9.5">2025</text>
+                    </g>
+                    <polyline class="rf-line rf-line--past" points="32.0,130.0 38.1,130.0 44.2,129.2 50.2,120.7 56.3,118.4 62.4,111.4 68.5,110.7 74.5,120.7 80.6,100.6 86.7,73.5 92.8,76.6 98.8,92.1 104.9,85.1 111.0,77.4 117.1,85.9 123.2,90.6 129.2,106.0 135.3,104.5 141.4,110.7 147.5,115.3 153.5,123.8 159.6,126.1 165.7,126.9 171.8,125.4 177.8,127.7 183.9,125.4 190.0,128.5 196.1,130.0 202.2,130.0 208.2,130.0 214.3,130.0 220.4,130.0 226.5,130.0 232.5,129.2 238.6,130.0 244.7,130.0 250.8,130.0 256.8,130.0 262.9,130.0 269.0,130.0 275.1,128.5 281.2,130.0 287.2,130.0 293.3,130.0 299.4,129.2 305.5,129.2 311.5,129.2 317.6,128.5 323.7,130.0 329.8,129.2 335.8,127.7 341.9,129.2 348.0,130.0"/>
+                    <polyline class="rf-line rf-line--next" points="32.0,129.2 38.1,130.0 44.2,129.2 50.2,130.0 56.3,128.5 62.4,129.2 68.5,126.9 74.5,126.9 80.6,124.6 86.7,113.8 92.8,113.8 98.8,116.1 104.9,123.0 111.0,116.9 117.1,111.4 123.2,116.1 129.2,102.2 135.3,115.3 141.4,111.4 147.5,117.6 153.5,121.5 159.6,120.7 165.7,121.5 171.8,126.1 177.8,128.5 183.9,129.2 190.0,126.9 196.1,129.2 202.2,128.5 208.2,129.2 214.3,130.0 220.4,130.0 226.5,130.0 232.5,129.2 238.6,130.0 244.7,128.5 250.8,129.2 256.8,129.2 262.9,128.5 269.0,128.5 275.1,130.0 281.2,130.0 287.2,130.0 293.3,129.2 299.4,130.0 305.5,129.2 311.5,130.0 317.6,130.0 323.7,130.0 329.8,130.0 335.8,130.0 341.9,130.0 348.0,129.2"/>
+                    <polyline class="rf-line rf-line--now" points="32.0,130.0 38.1,128.5 44.2,130.0 50.2,130.0 56.3,130.0 62.4,129.2 68.5,129.2 74.5,126.1 80.6,116.1 86.7,122.3 92.8,109.9 98.8,102.2 104.9,95.2 111.0,87.5 117.1,53.4 123.2,58.1 129.2,46.5 135.3,48.0 141.4,38.7 147.5,17.1 153.5,82.8 159.6,76.6 165.7,76.6 171.8,91.3 177.8,73.5 183.9,113.8 190.0,123.0 196.1,125.4 202.2,127.7 208.2,130.0 214.3,127.7 220.4,128.5 226.5,124.6 232.5,126.9 238.6,130.0 244.7,128.5 250.8,129.2 256.8,128.5 262.9,129.2 269.0,130.0 275.1,129.2 281.2,130.0 287.2,129.2 293.3,130.0 299.4,130.0 305.5,130.0 311.5,130.0 317.6,130.0 323.7,130.0 329.8,130.0 335.8,129.2 341.9,130.0 348.0,130.0"/>
+                    <circle class="rf-dot" cx="86.7" cy="73.5" r="2.2"/>
+                    <circle class="rf-dot rf-dot--soft" cx="129.2" cy="102.2" r="2"/>
+                    <circle class="rf-dot rf-dot--hl" cx="147.5" cy="17.1" r="2.8"/>
+                    <text class="rf-callout rf-callout--past" x="86.7" y="68" text-anchor="middle">73 · SE 10</text>
+                    <text class="rf-callout" x="156" y="30">146 · SE 20</text>
                     <text class="rf-axis" x="32.0" y="147" text-anchor="middle">SE 1</text>
                     <text class="rf-axis" x="104.9" y="147" text-anchor="middle">SE 13</text>
                     <text class="rf-axis" x="183.9" y="147" text-anchor="middle">SE 26</text>
                     <text class="rf-axis" x="262.9" y="147" text-anchor="middle">SE 39</text>
                     <text class="rf-axis" x="341.9" y="147" text-anchor="middle">SE 52</text>
                   </svg>
-                  <figcaption>Fonte: SINAN/DATASUS (microdados), 2024 — notificações de dengue de residentes em Itirapina por semana epidemiológica.</figcaption>
+                  <figcaption>Fonte: SINAN/DATASUS (microdados), 2015, 2024 e 2025 — notificações de dengue de residentes em Itirapina por semana epidemiológica.</figcaption>
                 </figure>
 
-                <p>Em 2023 foram 5 notificações; em 2025, 305 — a circulação do vírus não voltou ao patamar anterior.</p>
+                <p>A recuperação foi mais lenta: 305 notificações em 2025, contra 13 em 2016. Em 2026, até a semana 44, foram 14 — por ora, sem nova onda.</p>
               </div>
 
               <div class="report-footer">
@@ -320,12 +332,12 @@
 
               <div class="report-body">
                 <ol class="report-method">
-                  <li>SINAN/DATASUS (microdados): notificações de dengue de residentes em Itirapina por semana epidemiológica — 2024, 1.255 notificações, pico de 146 na semana 20.</li>
-                  <li>Classificação: 1.230 dengue, 21 dengue com sinais de alarme, 1 dengue grave; 2 descartadas e 1 sem classificação. Soma 1.255.</li>
-                  <li>Contexto: 5 notificações em 2023 e 305 em 2025.</li>
+                  <li>SINAN/DATASUS (microdados): notificações de dengue de residentes em Itirapina por semana epidemiológica — 2015 (707), 2024 (1.255) e 2025 (305).</li>
+                  <li>Classificação em 2024: 1.230 dengue, 21 dengue com sinais de alarme, 1 dengue grave; 2 descartadas e 1 sem classificação. Soma 1.255.</li>
+                  <li>Conferência: 2026 parcial (até a semana 44) soma 14 notificações, contra 303 no mesmo período de 2025.</li>
                 </ol>
 
-                <p class="report-check">SINAN: 1.255 notificações em 2024 · pico 146 na SE 20</p>
+                <p class="report-check">SINAN: 707 em 2015 · 1.255 em 2024 · 305 em 2025</p>
               </div>
 
               <div class="report-footer">

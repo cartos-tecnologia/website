@@ -810,9 +810,51 @@ p {
   fill: var(--accent);
 }
 
-.rf-area {
+.rf-dot--soft {
   fill: var(--forest);
-  opacity: 0.07;
+  opacity: 0.45;
+}
+
+.rf-line--past {
+  stroke-width: 1.7;
+}
+
+.rf-line--now {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+
+.rf-line--next {
+  stroke-width: 1.4;
+  opacity: 0.35;
+}
+
+.rf-swatch {
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.rf-swatch--past {
+  stroke: var(--forest);
+  stroke-width: 1.7;
+}
+
+.rf-swatch--now {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+
+.rf-swatch--next {
+  stroke: var(--forest);
+  stroke-width: 1.4;
+  opacity: 0.45;
+}
+
+.rf-legend-label {
+  fill: var(--muted);
+  font-family: var(--sans);
+  font-size: 9.5px;
+  font-weight: 500;
 }
 
 .rf-callout {
@@ -820,6 +862,11 @@ p {
   font-family: var(--sans);
   font-size: 10.5px;
   font-weight: 600;
+}
+
+.rf-callout--past {
+  fill: var(--forest);
+  font-size: 10px;
 }
 
 .rf-bar {
