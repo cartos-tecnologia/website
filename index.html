@@ -92,47 +92,79 @@
             </div>
           </figure>
 
-          <article class="report-card" aria-label="Prévia de uma seção do mapa de saúde">
-            <div class="report-top">
-              <span class="report-kicker">Mapa de saúde · Itirapina (3523602), SP</span>
-              <span class="report-page">01 / 07</span>
-            </div>
+          <div class="report-stack">
+            <input class="report-switch" type="radio" name="report-card" id="report-section" checked aria-label="Ver a seção do documento">
+            <input class="report-switch" type="radio" name="report-card" id="report-sources" aria-label="Ver como os dados foram obtidos">
 
-            <h2>Onde nascem os bebês de Itirapina</h2>
-            <p class="report-sub">Local de nascimento e rede de assistência ao parto</p>
+            <article class="report-card report-card--section" aria-label="Prévia de uma seção do mapa de saúde">
+              <div class="report-top">
+                <span class="report-kicker">Mapa de saúde · Itirapina (3523602), SP</span>
+                <span class="report-page">01 / 07</span>
+              </div>
 
-            <div class="report-body">
-              <p>Quase todos os bebês de mães residentes em Itirapina nasceram fora do município em 2022: dos 157 nascidos vivos de moradoras, 116 nasceram em Rio Claro, 36 em São Carlos e 3 em Itirapina.</p>
+              <h2>Onde nascem os bebês de Itirapina</h2>
+              <p class="report-sub">Local de nascimento e rede de assistência ao parto</p>
 
-              <figure class="report-figure">
-                <svg viewBox="0 0 360 160" role="img" aria-label="Nascidos vivos de mães residentes em Itirapina em 2022, por município de nascimento: Rio Claro 116, São Carlos 36, Itirapina 3, outros municípios 2.">
-                  <text class="rf-label" x="0" y="27">Rio Claro</text>
-                  <rect class="rf-bar" x="78" y="14" width="232" height="18" rx="3"/>
-                  <text class="rf-value" x="316" y="27">116</text>
+              <div class="report-body">
+                <p>Quase todos os bebês de mães residentes em Itirapina nasceram fora do município em 2022: dos 157 nascidos vivos de moradoras, 116 nasceram em Rio Claro, 36 em São Carlos e 3 em Itirapina.</p>
 
-                  <text class="rf-label" x="0" y="65">São Carlos</text>
-                  <rect class="rf-bar" x="78" y="52" width="72" height="18" rx="3"/>
-                  <text class="rf-value" x="156" y="65">36</text>
+                <figure class="report-figure">
+                  <svg viewBox="0 0 360 160" role="img" aria-label="Nascidos vivos de mães residentes em Itirapina em 2022, por município de nascimento: Rio Claro 116, São Carlos 36, Itirapina 3, outros municípios 2.">
+                    <text class="rf-label" x="0" y="27">Rio Claro</text>
+                    <rect class="rf-bar" x="78" y="14" width="232" height="18" rx="3"/>
+                    <text class="rf-value" x="316" y="27">116</text>
 
-                  <text class="rf-label rf-label--hl" x="0" y="103">Itirapina</text>
-                  <rect class="rf-bar rf-bar--hl" x="78" y="90" width="6" height="18" rx="2.5"/>
-                  <text class="rf-value rf-value--hl" x="90" y="103">3</text>
+                    <text class="rf-label" x="0" y="65">São Carlos</text>
+                    <rect class="rf-bar" x="78" y="52" width="72" height="18" rx="3"/>
+                    <text class="rf-value" x="156" y="65">36</text>
 
-                  <text class="rf-label" x="0" y="141">Outros</text>
-                  <rect class="rf-bar rf-bar--rest" x="78" y="128" width="4" height="18" rx="2"/>
-                  <text class="rf-value" x="88" y="141">2</text>
-                </svg>
-                <figcaption>Nascidos vivos de mães residentes em Itirapina, por município de nascimento. 2022. Fonte: SINASC/DATASUS. Outros: Limeira 1, Ribeirão Preto 1.</figcaption>
-              </figure>
+                    <text class="rf-label rf-label--hl" x="0" y="103">Itirapina</text>
+                    <rect class="rf-bar rf-bar--hl" x="78" y="90" width="6" height="18" rx="2.5"/>
+                    <text class="rf-value rf-value--hl" x="90" y="103">3</text>
 
-              <p>O Hospital São José está registrado no CNES sem centro obstétrico, e o município teve de 1 a 4 nascimentos por ano desde 2019.</p>
-            </div>
+                    <text class="rf-label" x="0" y="141">Outros</text>
+                    <rect class="rf-bar rf-bar--rest" x="78" y="128" width="4" height="18" rx="2"/>
+                    <text class="rf-value" x="88" y="141">2</text>
+                  </svg>
+                  <figcaption>Nascidos vivos de mães residentes em Itirapina, por município de nascimento. 2022. Fonte: SINASC/DATASUS. Outros: Limeira 1, Ribeirão Preto 1.</figcaption>
+                </figure>
 
-            <div class="report-footer">
-              <span class="report-badge">Seção do documento</span>
-              <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
+                <p>O Hospital São José está registrado no CNES sem centro obstétrico, e o município teve de 1 a 4 nascimentos por ano desde 2019.</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Seção do documento</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="report-card report-card--sources" aria-label="Como os números foram obtidos">
+              <div class="report-top">
+                <span class="report-kicker">Por trás dos números · Itirapina (3523602), SP</span>
+                <span class="report-page">Anexo</span>
+              </div>
+
+              <h2>Como os números foram obtidos</h2>
+
+              <div class="report-body">
+                <ol class="report-method">
+                  <li>TabNet, SINASC: def <span class="report-code">sinasc/cnv/nvsp.def</span>, município 271 (Itirapina), arquivo <span class="report-code">nvsp22.dbf</span> — 157 nascidos vivos de mães residentes e 3 ocorridos no município.</li>
+                  <li>Microdados SINASC 2022 (parquet, PySUS): <span class="report-code">CODMUNRES × CODMUNNASC</span> mostram cada nascimento — Rio Claro 116, São Carlos 36, Itirapina 3, Limeira 1, Ribeirão Preto 1. Os totais de 157 e 3 batem com o TabNet.</li>
+                  <li>CNES, estabelecimento 2798239 (Hospital São José): sem centro obstétrico ou neonatal registrado; TabNet mostra 1 a 4 nascimentos por ano no município desde 2019.</li>
+                </ol>
+
+                <p class="report-check">157 = 157 · 3 = 3 (TabNet × microdados)</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Fontes e método</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <label class="report-peek report-peek--sources" for="report-sources">Como os dados foram obtidos <span aria-hidden="true">→</span></label>
+            <label class="report-peek report-peek--section" for="report-section"><span aria-hidden="true">←</span> Voltar à seção</label>
+          </div>
         </div>
       </div>
     </section>
