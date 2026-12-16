@@ -29,6 +29,7 @@ assets/
   favicon.svg
   apple-touch-icon-180.png
   og-image.png      Open Graph image 1200x630
+  hero-process.svg  hero process diagram 480x420
   sources/          institution logos (sus, sinan, datasus, ibge, cnes) for the sources marquee
 ```
 
