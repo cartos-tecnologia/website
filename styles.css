@@ -390,9 +390,17 @@ p {
   text-align: right;
 }
 
-.demo-map {
+.demo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.map-card {
   position: relative;
-  overflow: hidden;
+  z-index: 2;
+  margin: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--paper-raised);
@@ -401,14 +409,15 @@ p {
 
 .map-visual {
   position: relative;
-  aspect-ratio: 2.3 / 1.25;
-  overflow: hidden;
+  aspect-ratio: 1.10 / 0.5565;
+  border-radius: calc(var(--radius) - 1px);
   background: var(--map-bg);
 }
 
 .map-image {
   width: 100%;
   height: 100%;
+  border-radius: inherit;
   object-fit: cover;
 }
 
@@ -435,29 +444,29 @@ p {
 }
 
 .map-place--saocarlos {
-  top: 16.4%;
-  left: 30.5%;
+  top: 9%;
+  left: 35.9%;
 }
 
 .map-place--brotas {
-  top: 50%;
-  left: 22.2%;
+  top: 39.2%;
+  left: 15.5%;
 }
 
 .map-place--rioclaro {
-  top: 58.6%;
-  left: 43.7%;
+  top: 58.4%;
+  left: 62.4%;
 }
 
 .map-place--saopedro {
-  top: 71.1%;
-  left: 29.8%;
+  top: 87.3%;
+  left: 33.5%;
 }
 
 .map-marker {
   position: absolute;
-  top: 50%;
-  left: 34%;
+  top: 39.6%;
+  left: 42.5%;
   z-index: 3;
   transform: translate(-50%, -50%);
 }
@@ -521,6 +530,7 @@ p {
   z-index: 6;
   width: 100%;
   height: 100%;
+  overflow: visible;
   pointer-events: none;
 }
 
@@ -534,8 +544,8 @@ p {
 
 .map-connector-dot {
   position: absolute;
-  top: 49%;
-  left: 38%;
+  top: 38.6%;
+  left: 48.5%;
   z-index: 6;
   width: 5px;
   height: 5px;
@@ -548,17 +558,14 @@ p {
 
 /* Report preview */
 
-.report-overlay {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 5;
+.report-card {
   display: flex;
   flex-direction: column;
-  width: 50%;
-  padding: 38px 3.5% 30px 12%;
-  background: linear-gradient(90deg, rgba(251, 249, 243, 0) 0%, rgba(251, 249, 243, 0.4) 8%, rgba(251, 249, 243, 0.9) 20%, rgba(251, 249, 243, 0.98) 30%, var(--paper-raised) 44%);
+  padding: 34px 34px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-raised);
+  box-shadow: 0 34px 64px -56px rgba(23, 35, 27, 0.7);
 }
 
 .report-top {
@@ -585,10 +592,10 @@ p {
   white-space: nowrap;
 }
 
-.report-overlay h2 {
+.report-card h2 {
   margin: 24px 0 7px;
   font-family: var(--serif);
-  font-size: 2rem;
+  font-size: 1.85rem;
   font-weight: 400;
   letter-spacing: -0.035em;
   line-height: 1.1;
@@ -1136,13 +1143,13 @@ p {
     max-width: 390px;
   }
 
-  .report-overlay {
+  .report-card {
     padding-top: 30px;
     padding-bottom: 26px;
   }
 
-  .report-overlay h2 {
-    font-size: 1.75rem;
+  .report-card h2 {
+    font-size: 1.7rem;
   }
 
   .section-head {
@@ -1178,9 +1185,8 @@ p {
     margin-top: 52px;
   }
 
-  .demo-map {
-    display: flex;
-    flex-direction: column;
+  .demo-grid {
+    grid-template-columns: 1fr;
   }
 
   .map-visual {
@@ -1196,15 +1202,8 @@ p {
     display: none;
   }
 
-  .report-overlay {
-    position: static;
-    width: 100%;
-    padding: 32px 30px 28px;
-    background: var(--paper-raised);
-  }
-
-  .report-overlay h2 {
-    font-size: 2rem;
+  .report-card h2 {
+    font-size: 1.9rem;
   }
 
   .report-body {
@@ -1471,8 +1470,8 @@ p {
     padding: 5px 5px 4px;
   }
 
-  .report-overlay {
-    padding: 24px 22px 20px;
+  .report-card {
+    padding: 26px 22px 22px;
   }
 
   .report-top {
@@ -1480,8 +1479,8 @@ p {
     gap: 10px;
   }
 
-  .report-overlay h2 {
-    font-size: 1.65rem;
+  .report-card h2 {
+    font-size: 1.6rem;
   }
 
   .report-footer {
