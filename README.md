@@ -40,7 +40,7 @@ python3 -m http.server 8000
 
 - The map demo is static. It has no live data or interactivity.
 - The report preview uses real Itirapina data: SINASC/DATASUS (2022) and IBGE.
-- The report card has a second view (sources and method) swapped with CSS-only radio inputs; no JS.
+- The report card is a two-section deck (each section plus its sources view), swapped with CSS-only radio inputs; no JS. The pager pill in the footer moves between sections.
 - The contact form has no backend yet. Its action is `#`.
 - `contato@cartografo.com.br` is a placeholder address.
 - IBM Plex Sans and IBM Plex Serif load from Google Fonts, with system fallbacks.
