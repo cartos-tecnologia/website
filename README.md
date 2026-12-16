@@ -1,6 +1,6 @@
 # site-cartografo
 
-Landing page for Cartógrafo, a product that maps healthcare across municipalities and regions of Brazil.
+Landing page for Carto, a product that maps healthcare across municipalities and regions of Brazil.
 
 Audience: Organizações Sociais de Saúde, public health officials, private healthcare institutions — anyone who needs an overview of a municipality or region.
 
@@ -22,9 +22,12 @@ index.html          landing page
 contact.html        contact page
 styles.css          global styles
 assets/
+  carto-tokens.css  Carto brand tokens v2.0.0 (colors, fonts, scale)
+  carto-logo-horizontal.svg  header/footer logo lockup
   map-itirapina.svg regional map demo
   sp-locator.svg    São Paulo locator inset
   favicon.svg
+  apple-touch-icon-180.png
   sources/          institution logos (sus, sinan, datasus, ibge, cnes) for the sources marquee
 ```
 
@@ -45,4 +48,5 @@ python3 -m http.server 8000
 - The report card is a three-section deck (each section plus its sources view), swapped with CSS-only radio inputs; no JS. Folder tabs on the card top switch sections.
 - The contact form has no backend yet. Its action is `#`.
 - `contato@cartografo.com.br` is a placeholder address.
-- IBM Plex Sans and IBM Plex Serif load from Google Fonts, with system fallbacks.
+- Archivo (text), Newsreader (display) and JetBrains Mono (data/labels) load from Google Fonts, with system fallbacks.
+- Visual identity follows the Carto brand kit v2.0.0 ("Atlântico e Argila"); tokens are copied to `assets/carto-tokens.css`.
