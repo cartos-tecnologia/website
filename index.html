@@ -104,173 +104,23 @@
           </figure>
 
           <div class="report-stack">
-            <input class="report-switch" type="radio" name="report-card" id="card-s1" checked aria-label="Seção 1: Onde nascem os bebês de Itirapina">
-            <input class="report-switch" type="radio" name="report-card" id="card-s1-src" aria-label="Fontes da seção 1">
-            <input class="report-switch" type="radio" name="report-card" id="card-s2" aria-label="Seção 2: Nascidos vivos em queda">
-            <input class="report-switch" type="radio" name="report-card" id="card-s2-src" aria-label="Fontes da seção 2">
-            <input class="report-switch" type="radio" name="report-card" id="card-s3" aria-label="Seção 3: Dengue: 2015 e 2024, duas ondas">
-            <input class="report-switch" type="radio" name="report-card" id="card-s3-src" aria-label="Fontes da seção 3">
+            <input class="report-switch" type="radio" name="report-card" id="card-s3" checked aria-label="Seção 1: Dengue: 2015 e 2024, duas ondas">
+            <input class="report-switch" type="radio" name="report-card" id="card-s3-src" aria-label="Fontes da seção 1">
+            <input class="report-switch" type="radio" name="report-card" id="card-s1" aria-label="Seção 2: Onde nascem os bebês de Itirapina">
+            <input class="report-switch" type="radio" name="report-card" id="card-s1-src" aria-label="Fontes da seção 2">
+            <input class="report-switch" type="radio" name="report-card" id="card-s2" aria-label="Seção 3: Nascidos vivos em queda">
+            <input class="report-switch" type="radio" name="report-card" id="card-s2-src" aria-label="Fontes da seção 3">
 
             <div class="report-tabs">
+              <label class="report-tab report-tab--s3" for="card-s3">Dengue</label>
               <label class="report-tab report-tab--s1" for="card-s1">Onde nascem os bebês</label>
               <label class="report-tab report-tab--s2" for="card-s2">Nascidos vivos em queda</label>
-              <label class="report-tab report-tab--s3" for="card-s3">Dengue</label>
             </div>
-
-            <article class="report-card report-card--s1" aria-label="Prévia de uma seção do mapa de saúde">
-              <div class="report-top">
-                <span class="report-kicker">Mapa de saúde · Itirapina (3523602), SP</span>
-                <span class="report-page">01 / 03</span>
-                <label class="report-top-switch" for="card-s1-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
-              </div>
-
-              <h2>Onde nascem os bebês de Itirapina</h2>
-              <p class="report-sub">Local de nascimento e rede de assistência ao parto</p>
-
-              <div class="report-body">
-                <p>Quase todos os bebês de mães residentes em Itirapina nasceram fora do município em 2022: dos 157 nascidos vivos de moradoras, 116 nasceram em Rio Claro, 36 em São Carlos e 3 em Itirapina.</p>
-
-                <figure class="report-figure">
-                  <svg viewBox="0 0 360 160" role="img" aria-label="Nascidos vivos de mães residentes em Itirapina em 2022, por município de nascimento: Rio Claro 116, São Carlos 36, Itirapina 3, outros municípios 2.">
-                    <text class="rf-label" x="0" y="27">Rio Claro</text>
-                    <rect class="rf-bar" x="78" y="14" width="232" height="18" rx="3"/>
-                    <text class="rf-value" x="316" y="27">116</text>
-
-                    <text class="rf-label" x="0" y="65">São Carlos</text>
-                    <rect class="rf-bar" x="78" y="52" width="72" height="18" rx="3"/>
-                    <text class="rf-value" x="156" y="65">36</text>
-
-                    <text class="rf-label rf-label--hl" x="0" y="103">Itirapina</text>
-                    <rect class="rf-bar rf-bar--hl" x="78" y="90" width="6" height="18" rx="2.5"/>
-                    <text class="rf-value rf-value--hl" x="90" y="103">3</text>
-
-                    <text class="rf-label" x="0" y="141">Outros</text>
-                    <rect class="rf-bar rf-bar--rest" x="78" y="128" width="4" height="18" rx="2"/>
-                    <text class="rf-value" x="88" y="141">2</text>
-                  </svg>
-                  <figcaption>Nascidos vivos de mães residentes em Itirapina, por município de nascimento. 2022. Fonte: SINASC/DATASUS. Outros: Limeira 1, Ribeirão Preto 1.</figcaption>
-                </figure>
-
-                <p>O Hospital São José está registrado no CNES sem centro obstétrico, e o município teve de 1 a 4 nascimentos por ano desde 2019.</p>
-              </div>
-
-              <div class="report-footer">
-                <span class="report-badge">Seção do documento</span>
-                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
-              </div>
-
-              <label class="report-peek" for="card-s1-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
-            </article>
-
-            <article class="report-card report-card--s1-src" aria-label="Como os números foram obtidos">
-              <div class="report-top">
-                <span class="report-kicker">Por trás dos números · Itirapina (3523602), SP</span>
-                <span class="report-page">Anexo</span>
-                <label class="report-top-switch" for="card-s1"><span aria-hidden="true">↑</span> Voltar à seção</label>
-              </div>
-
-              <h2>Como os números foram obtidos</h2>
-
-              <div class="report-body">
-                <ol class="report-method">
-                  <li>SINASC/DATASUS (TabNet): 157 nascidos vivos de mães residentes em Itirapina em 2022; 3 nasceram no município.</li>
-                  <li>Microdados do SINASC 2022, um registro por nascimento: mostram o município de nascimento de cada um dos 157 — Rio Claro 116, São Carlos 36, Itirapina 3, Limeira 1, Ribeirão Preto 1. Totais conferem com o TabNet.</li>
-                  <li>CNES, cadastro de estabelecimentos de saúde: Hospital São José registrado sem centro obstétrico ou neonatal. Na série do TabNet, 1 a 4 nascimentos por ano no município desde 2019.</li>
-                </ol>
-
-                <p class="report-check">157 = 157 · 3 = 3 (TabNet × microdados)</p>
-              </div>
-
-              <div class="report-footer">
-                <span class="report-badge">Fontes</span>
-                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
-              </div>
-
-              <label class="report-peek" for="card-s1"><span aria-hidden="true">↑</span> Voltar à seção</label>
-            </article>
-
-            <article class="report-card report-card--s2" aria-label="Prévia de uma seção do mapa de saúde">
-              <div class="report-top">
-                <span class="report-kicker">Nascidos vivos · Itirapina (3523602), SP</span>
-                <span class="report-page">02 / 03</span>
-                <label class="report-top-switch" for="card-s2-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
-              </div>
-
-              <h2>Nascidos vivos em queda</h2>
-
-              <div class="report-body">
-                <p>O total de nascidos vivos de mães residentes em Itirapina caiu 32% em onze anos: foram 178 em 2014 e 121 em 2025, ou 57 nascimentos a menos por ano. O menor valor da série ocorreu em 2024, com 120 registros.</p>
-
-                <figure class="report-figure">
-                  <svg viewBox="0 0 360 160" role="img" aria-label="Série histórica de nascidos vivos de mães residentes em Itirapina, 2014 a 2025: 178, 147, 153, 171, 178, 161, 159, 162, 157, 135, 120, 121. Eixo vertical começa em zero.">
-                      <line class="rf-grid" x1="32" y1="14.0" x2="348" y2="14.0"/>
-                      <line class="rf-grid" x1="32" y1="52.7" x2="348" y2="52.7"/>
-                      <line class="rf-grid" x1="32" y1="91.3" x2="348" y2="91.3"/>
-                      <line class="rf-grid" x1="32" y1="130.0" x2="348" y2="130.0"/>
-                      <polyline class="rf-line" points="32.0,15.3 60.7,35.3 89.5,31.4 118.2,19.8 146.9,15.3 175.6,26.2 204.4,27.5 233.1,25.6 261.8,28.8 290.5,43.0 319.3,52.7 348.0,52.0"/>
-                      <circle class="rf-dot" cx="32.0" cy="15.3" r="1.9"/>
-                      <circle class="rf-dot" cx="60.7" cy="35.3" r="1.9"/>
-                      <circle class="rf-dot" cx="89.5" cy="31.4" r="1.9"/>
-                      <circle class="rf-dot" cx="118.2" cy="19.8" r="1.9"/>
-                      <circle class="rf-dot" cx="146.9" cy="15.3" r="1.9"/>
-                      <circle class="rf-dot" cx="175.6" cy="26.2" r="1.9"/>
-                      <circle class="rf-dot" cx="204.4" cy="27.5" r="1.9"/>
-                      <circle class="rf-dot" cx="233.1" cy="25.6" r="1.9"/>
-                      <circle class="rf-dot" cx="261.8" cy="28.8" r="1.9"/>
-                      <circle class="rf-dot" cx="290.5" cy="43.0" r="1.9"/>
-                      <circle class="rf-dot" cx="319.3" cy="52.7" r="1.9"/>
-                      <circle class="rf-dot rf-dot--hl" cx="348.0" cy="52.0" r="2.8"/>
-                      <text class="rf-value" x="32" y="8.3" text-anchor="middle">178</text>
-                      <text class="rf-value rf-value--soft" x="319.3" y="65.2" text-anchor="middle">120</text>
-                      <text class="rf-value rf-value--hl" x="348" y="45.0" text-anchor="middle">121</text>
-                      <text class="rf-axis" x="32.0" y="147" text-anchor="middle">2014</text>
-                      <text class="rf-axis" x="175.6" y="147" text-anchor="middle">2019</text>
-                      <text class="rf-axis" x="348.0" y="147" text-anchor="middle">2025</text>
-                    </svg>
-                  <figcaption>Fonte: SINASC/DATASUS (TabNet), 2014–2025 — nascidos vivos de mães residentes em Itirapina (SP).</figcaption>
-                </figure>
-
-                <p>A queda se acentua de 2022 em diante: desde então, o total anual não passa de 157 nascidos vivos.</p>
-              </div>
-
-              <div class="report-footer">
-                <span class="report-badge">Seção do documento</span>
-                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
-              </div>
-
-              <label class="report-peek" for="card-s2-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
-            </article>
-
-            <article class="report-card report-card--s2-src" aria-label="Como os números foram obtidos">
-              <div class="report-top">
-                <span class="report-kicker">Por trás dos números · Itirapina (3523602), SP</span>
-                <span class="report-page">Anexo</span>
-                <label class="report-top-switch" for="card-s2"><span aria-hidden="true">↑</span> Voltar à seção</label>
-              </div>
-
-              <h2>Como os números foram obtidos</h2>
-
-              <div class="report-body">
-                <ol class="report-method">
-                  <li>SINASC/DATASUS (TabNet): nascidos vivos de mães residentes em Itirapina por ano, 2014–2025 — de 178 em 2014 a 121 em 2025.</li>
-                  <li>Microdados do SINASC, um registro por nascimento: em 2022, 157 nascidos vivos de mães residentes em Itirapina, igual ao total do TabNet.</li>
-                </ol>
-
-                <p class="report-check">157 = 157 (TabNet × microdados 2022)</p>
-              </div>
-
-              <div class="report-footer">
-                <span class="report-badge">Fontes</span>
-                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
-              </div>
-
-              <label class="report-peek" for="card-s2"><span aria-hidden="true">↑</span> Voltar à seção</label>
-            </article>
 
             <article class="report-card report-card--s3" aria-label="Prévia de uma seção do mapa de saúde">
               <div class="report-top">
                 <span class="report-kicker">Dengue · Itirapina (3523602), SP</span>
-                <span class="report-page">03 / 03</span>
+                <span class="report-page">01 / 03</span>
                 <label class="report-top-switch" for="card-s3-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
               </div>
 
@@ -346,6 +196,156 @@
               </div>
 
               <label class="report-peek" for="card-s3"><span aria-hidden="true">↑</span> Voltar à seção</label>
+            </article>
+
+            <article class="report-card report-card--s1" aria-label="Prévia de uma seção do mapa de saúde">
+              <div class="report-top">
+                <span class="report-kicker">Mapa de saúde · Itirapina (3523602), SP</span>
+                <span class="report-page">02 / 03</span>
+                <label class="report-top-switch" for="card-s1-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
+              </div>
+
+              <h2>Onde nascem os bebês de Itirapina</h2>
+              <p class="report-sub">Local de nascimento e rede de assistência ao parto</p>
+
+              <div class="report-body">
+                <p>Quase todos os bebês de mães residentes em Itirapina nasceram fora do município em 2022: dos 157 nascidos vivos de moradoras, 116 nasceram em Rio Claro, 36 em São Carlos e 3 em Itirapina.</p>
+
+                <figure class="report-figure">
+                  <svg viewBox="0 0 360 160" role="img" aria-label="Nascidos vivos de mães residentes em Itirapina em 2022, por município de nascimento: Rio Claro 116, São Carlos 36, Itirapina 3, outros municípios 2.">
+                    <text class="rf-label" x="0" y="27">Rio Claro</text>
+                    <rect class="rf-bar" x="78" y="14" width="232" height="18" rx="3"/>
+                    <text class="rf-value" x="316" y="27">116</text>
+
+                    <text class="rf-label" x="0" y="65">São Carlos</text>
+                    <rect class="rf-bar" x="78" y="52" width="72" height="18" rx="3"/>
+                    <text class="rf-value" x="156" y="65">36</text>
+
+                    <text class="rf-label rf-label--hl" x="0" y="103">Itirapina</text>
+                    <rect class="rf-bar rf-bar--hl" x="78" y="90" width="6" height="18" rx="2.5"/>
+                    <text class="rf-value rf-value--hl" x="90" y="103">3</text>
+
+                    <text class="rf-label" x="0" y="141">Outros</text>
+                    <rect class="rf-bar rf-bar--rest" x="78" y="128" width="4" height="18" rx="2"/>
+                    <text class="rf-value" x="88" y="141">2</text>
+                  </svg>
+                  <figcaption>Nascidos vivos de mães residentes em Itirapina, por município de nascimento. 2022. Fonte: SINASC/DATASUS. Outros: Limeira 1, Ribeirão Preto 1.</figcaption>
+                </figure>
+
+                <p>O Hospital São José está registrado no CNES sem centro obstétrico, e o município teve de 1 a 4 nascimentos por ano desde 2019.</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Seção do documento</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+
+              <label class="report-peek" for="card-s1-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
+            </article>
+
+            <article class="report-card report-card--s1-src" aria-label="Como os números foram obtidos">
+              <div class="report-top">
+                <span class="report-kicker">Por trás dos números · Itirapina (3523602), SP</span>
+                <span class="report-page">Anexo</span>
+                <label class="report-top-switch" for="card-s1"><span aria-hidden="true">↑</span> Voltar à seção</label>
+              </div>
+
+              <h2>Como os números foram obtidos</h2>
+
+              <div class="report-body">
+                <ol class="report-method">
+                  <li>SINASC/DATASUS (TabNet): 157 nascidos vivos de mães residentes em Itirapina em 2022; 3 nasceram no município.</li>
+                  <li>Microdados do SINASC 2022, um registro por nascimento: mostram o município de nascimento de cada um dos 157 — Rio Claro 116, São Carlos 36, Itirapina 3, Limeira 1, Ribeirão Preto 1. Totais conferem com o TabNet.</li>
+                  <li>CNES, cadastro de estabelecimentos de saúde: Hospital São José registrado sem centro obstétrico ou neonatal. Na série do TabNet, 1 a 4 nascimentos por ano no município desde 2019.</li>
+                </ol>
+
+                <p class="report-check">157 = 157 · 3 = 3 (TabNet × microdados)</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Fontes</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+
+              <label class="report-peek" for="card-s1"><span aria-hidden="true">↑</span> Voltar à seção</label>
+            </article>
+
+            <article class="report-card report-card--s2" aria-label="Prévia de uma seção do mapa de saúde">
+              <div class="report-top">
+                <span class="report-kicker">Nascidos vivos · Itirapina (3523602), SP</span>
+                <span class="report-page">03 / 03</span>
+                <label class="report-top-switch" for="card-s2-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
+              </div>
+
+              <h2>Nascidos vivos em queda</h2>
+
+              <div class="report-body">
+                <p>O total de nascidos vivos de mães residentes em Itirapina caiu 32% em onze anos: foram 178 em 2014 e 121 em 2025, ou 57 nascimentos a menos por ano. O menor valor da série ocorreu em 2024, com 120 registros.</p>
+
+                <figure class="report-figure">
+                  <svg viewBox="0 0 360 160" role="img" aria-label="Série histórica de nascidos vivos de mães residentes em Itirapina, 2014 a 2025: 178, 147, 153, 171, 178, 161, 159, 162, 157, 135, 120, 121. Eixo vertical começa em zero.">
+                      <line class="rf-grid" x1="32" y1="14.0" x2="348" y2="14.0"/>
+                      <line class="rf-grid" x1="32" y1="52.7" x2="348" y2="52.7"/>
+                      <line class="rf-grid" x1="32" y1="91.3" x2="348" y2="91.3"/>
+                      <line class="rf-grid" x1="32" y1="130.0" x2="348" y2="130.0"/>
+                      <polyline class="rf-line" points="32.0,15.3 60.7,35.3 89.5,31.4 118.2,19.8 146.9,15.3 175.6,26.2 204.4,27.5 233.1,25.6 261.8,28.8 290.5,43.0 319.3,52.7 348.0,52.0"/>
+                      <circle class="rf-dot" cx="32.0" cy="15.3" r="1.9"/>
+                      <circle class="rf-dot" cx="60.7" cy="35.3" r="1.9"/>
+                      <circle class="rf-dot" cx="89.5" cy="31.4" r="1.9"/>
+                      <circle class="rf-dot" cx="118.2" cy="19.8" r="1.9"/>
+                      <circle class="rf-dot" cx="146.9" cy="15.3" r="1.9"/>
+                      <circle class="rf-dot" cx="175.6" cy="26.2" r="1.9"/>
+                      <circle class="rf-dot" cx="204.4" cy="27.5" r="1.9"/>
+                      <circle class="rf-dot" cx="233.1" cy="25.6" r="1.9"/>
+                      <circle class="rf-dot" cx="261.8" cy="28.8" r="1.9"/>
+                      <circle class="rf-dot" cx="290.5" cy="43.0" r="1.9"/>
+                      <circle class="rf-dot" cx="319.3" cy="52.7" r="1.9"/>
+                      <circle class="rf-dot rf-dot--hl" cx="348.0" cy="52.0" r="2.8"/>
+                      <text class="rf-value" x="32" y="8.3" text-anchor="middle">178</text>
+                      <text class="rf-value rf-value--soft" x="319.3" y="65.2" text-anchor="middle">120</text>
+                      <text class="rf-value rf-value--hl" x="348" y="45.0" text-anchor="middle">121</text>
+                      <text class="rf-axis" x="32.0" y="147" text-anchor="middle">2014</text>
+                      <text class="rf-axis" x="175.6" y="147" text-anchor="middle">2019</text>
+                      <text class="rf-axis" x="348.0" y="147" text-anchor="middle">2025</text>
+                    </svg>
+                  <figcaption>Fonte: SINASC/DATASUS (TabNet), 2014–2025 — nascidos vivos de mães residentes em Itirapina (SP).</figcaption>
+                </figure>
+
+                <p>A queda se acentua de 2022 em diante: desde então, o total anual não passa de 157 nascidos vivos.</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Seção do documento</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+
+              <label class="report-peek" for="card-s2-src">Como os dados foram obtidos <span aria-hidden="true">↓</span></label>
+            </article>
+
+            <article class="report-card report-card--s2-src" aria-label="Como os números foram obtidos">
+              <div class="report-top">
+                <span class="report-kicker">Por trás dos números · Itirapina (3523602), SP</span>
+                <span class="report-page">Anexo</span>
+                <label class="report-top-switch" for="card-s2"><span aria-hidden="true">↑</span> Voltar à seção</label>
+              </div>
+
+              <h2>Como os números foram obtidos</h2>
+
+              <div class="report-body">
+                <ol class="report-method">
+                  <li>SINASC/DATASUS (TabNet): nascidos vivos de mães residentes em Itirapina por ano, 2014–2025 — de 178 em 2014 a 121 em 2025.</li>
+                  <li>Microdados do SINASC, um registro por nascimento: em 2022, 157 nascidos vivos de mães residentes em Itirapina, igual ao total do TabNet.</li>
+                </ol>
+
+                <p class="report-check">157 = 157 (TabNet × microdados 2022)</p>
+              </div>
+
+              <div class="report-footer">
+                <span class="report-badge">Fontes</span>
+                <a class="report-link" href="contact.html">Solicitar demonstração <span aria-hidden="true">→</span></a>
+              </div>
+
+              <label class="report-peek" for="card-s2"><span aria-hidden="true">↑</span> Voltar à seção</label>
             </article>
           </div>
         </div>
