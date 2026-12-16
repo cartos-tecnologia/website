@@ -38,7 +38,7 @@
         <a href="contact.html" aria-current="page">Contato</a>
       </nav>
 
-      <a class="button button--small header-cta" href="#formulario">Solicitar orçamento</a>
+      <a class="button button--small header-cta" href="#contato-email">Solicitar orçamento</a>
     </div>
   </header>
 
@@ -48,7 +48,7 @@
         <div class="contact-copy">
           <p class="eyebrow">Contato</p>
           <h1 id="contact-title">Solicite um orçamento ou um diagnóstico-exemplo.</h1>
-          <p class="contact-lead">Preencha o formulário. A equipe responde para confirmar a região e o formato do documento.</p>
+          <p class="contact-lead">Envie um e-mail. A equipe responde para confirmar a região e o formato do documento.</p>
 
           <div class="audience-block">
             <p class="aside-label">Quem atendemos</p>
@@ -65,48 +65,21 @@
           </div>
         </div>
 
-        <!-- Formulário de contato: conectar a um endpoint quando definido. -->
-        <form class="contact-form" id="formulario" action="#" method="post">
-          <div class="form-head">
-            <h2>Solicitar orçamento</h2>
-            <p>Campos com * são obrigatórios.</p>
+        <div class="contact-email" id="contato-email" aria-labelledby="contact-email-title">
+          <div class="contact-email-head">
+            <h2 id="contact-email-title">Solicitar orçamento</h2>
+            <p>Envie um e-mail com os dados abaixo.</p>
           </div>
 
-          <div class="form-grid">
-            <label class="field">
-              <span>Nome <span class="req">*</span></span>
-              <input type="text" name="nome" autocomplete="name" required>
-            </label>
+          <p class="aside-label">Inclua no e-mail</p>
+          <ul class="contact-email-list">
+            <li>Região ou município de interesse</li>
+            <li>Organização</li>
+            <li>Nome</li>
+          </ul>
 
-            <label class="field">
-              <span>E-mail institucional <span class="req">*</span></span>
-              <input type="email" name="email" autocomplete="email" required>
-            </label>
-
-            <label class="field">
-              <span>Organização <span class="req">*</span></span>
-              <input type="text" name="organizacao" autocomplete="organization" required>
-            </label>
-
-            <label class="field">
-              <span>Cargo</span>
-              <input type="text" name="cargo" autocomplete="organization-title">
-            </label>
-
-            <label class="field field--full">
-              <span>Região ou população <span class="req">*</span></span>
-              <input type="text" name="regiao" placeholder="Ex.: Itirapina, SP" required>
-            </label>
-
-            <label class="field field--full">
-              <span>Mensagem <span class="req">*</span></span>
-              <textarea name="mensagem" placeholder="Que dados você precisa sobre a região?" required></textarea>
-            </label>
-          </div>
-
-          <button class="button" type="submit">Enviar solicitação</button>
-          <p class="form-note">Usamos seus dados apenas para responder a esta solicitação.</p>
-        </form>
+          <a class="button contact-email-button" href="mailto:contato@cartografo.com.br">contato@cartografo.com.br</a>
+        </div>
       </div>
     </section>
   </main>

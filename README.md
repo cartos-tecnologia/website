@@ -13,7 +13,7 @@ Audience: Organizações Sociais de Saúde, public health officials, private hea
 ## Pages
 
 - `index.html`: product landing page, with a static map demo of Itirapina, SP
-- `contact.html`: contact form mockup
+- `contact.html`: contact page with email contact block (mailto link)
 
 ## Structure
 
@@ -47,7 +47,7 @@ python3 -m http.server 8000
 - The map demo is static. It has no live data or interactivity.
 - The report preview uses real Itirapina data: SINASC/SINAN/DATASUS (2014–2026) and IBGE.
 - The report card is a three-section deck (each section plus its sources view), swapped with CSS-only radio inputs; no JS. Folder tabs on the card top switch sections.
-- The contact form has no backend yet. Its action is `#`.
+- `contact.html` has no form: contact is by e-mail (`mailto:` link).
 - `contato@cartografo.com.br` is a placeholder address.
 - Archivo (text), Newsreader (display) and JetBrains Mono (data/labels) load from Google Fonts, with system fallbacks.
 - Visual identity follows the Carto brand kit v2.0.0 ("Atlântico e Argila"); tokens are copied to `assets/carto-tokens.css`.
