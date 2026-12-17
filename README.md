@@ -31,7 +31,6 @@ assets/
   apple-touch-icon-180.png
   og-image.png      Open Graph image 1200x630
   hero-process.svg  hero process diagram 480x420
-  sources/          institution logos (sus, sinan, datasus, ibge, cnes) for the sources marquee
 ```
 
 Map assets come from the IBGE Malhas API. Details in `assets/README.md`.
@@ -48,7 +47,7 @@ python3 -m http.server 8000
 
 - The map demo is static. It has no live data or interactivity.
 - The report preview uses real Itirapina data: SINASC/SINAN/DATASUS (2014–2026) and IBGE.
-- The report card is a three-section deck (each section plus its sources view), swapped with CSS-only radio inputs; no JS. Folder tabs on the card top switch sections.
+- The report card is a three-section deck (each section plus its sources view), swapped with CSS-only radio inputs; no JS. Folder tabs on the card top switch sections. One `Solicitar orçamento` CTA sits below the deck, outside the mock document.
 - `contact.html` has no form: contact is by e-mail (`mailto:` link).
 - `contato@cartografo.com.br` is a placeholder address.
 - Archivo (text), Newsreader (display) and JetBrains Mono (data/labels) load from Google Fonts, with system fallbacks.
