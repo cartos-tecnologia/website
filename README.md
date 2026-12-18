@@ -31,7 +31,14 @@ assets/
   apple-touch-icon-180.png
   og-image.png      Open Graph image 1200x630
   hero-process.svg  hero process diagram 480x420
+  preco-diag-capa.png      #preco page card: Itirapina diagnóstico cover (page 1, 900x1272)
+  preco-diag-secao.png     #preco page card: Itirapina diagnóstico p8 (mortalidade, 900x1272)
+  preco-metodologia.png    #preco page card: Itirapina Metodologia p5 (conferências, 900x1272)
 ```
+
+The `preco-*.png` cards are rendered at 150 dpi from
+`../cartografo/maps/itirapina/report/itirapina-diagnostico.pdf` and
+`itirapina-metodologia.pdf` (pdftoppm, resized to 900px wide).
 
 Map assets come from the IBGE Malhas API. Details in `assets/README.md`.
 
