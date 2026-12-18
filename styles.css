@@ -28,7 +28,7 @@ html {
 #demonstracao,
 #produto,
 #como-funciona,
-#valor {
+#preco {
   scroll-margin-top: 16px;
 }
 
@@ -977,13 +977,13 @@ p {
   line-height: 1.7;
 }
 
-/* Valor */
+/* Preço */
 
-.valor {
+.preco {
   padding: 0 0 92px;
 }
 
-.valor h2 {
+.preco h2 {
   max-width: 760px;
   margin: 0 0 20px;
   font-family: var(--serif);
@@ -993,7 +993,7 @@ p {
   line-height: 1.15;
 }
 
-.valor-price {
+.preco-price {
   margin: 0 0 8px;
   font-family: var(--sans);
   font-size: var(--fs-statement);
@@ -1001,7 +1001,7 @@ p {
   line-height: 1.45;
 }
 
-.valor-body {
+.preco-body {
   max-width: 620px;
   margin: 0 0 6px;
   color: var(--cg-muted);
@@ -1009,18 +1009,18 @@ p {
   line-height: 1.7;
 }
 
-.valor-pages {
+.preco-pages {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin-top: 44px;
 }
 
-.valor-page {
+.preco-page {
   margin: 0;
 }
 
-.valor-page img {
+.preco-page img {
   display: block;
   width: 100%;
   height: auto;
@@ -1029,7 +1029,7 @@ p {
   background: var(--cg-surface);
 }
 
-.valor-page figcaption {
+.preco-page figcaption {
   margin-top: 10px;
   color: var(--cg-muted);
   font-size: var(--fs-meta);
@@ -1561,11 +1561,11 @@ p {
     padding: 68px 0;
   }
 
-  .valor {
+  .preco {
     padding: 0 0 68px;
   }
 
-  .valor-pages {
+  .preco-pages {
     grid-template-columns: 1fr;
     gap: 28px;
     margin-top: 34px;
