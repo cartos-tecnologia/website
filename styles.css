@@ -1052,12 +1052,13 @@ p {
 }
 
 .cta .cta-value-body {
+  margin-bottom: 10px;
   color: var(--cg-muted-on-dark);
 }
 
 .cta .cta-value-note {
   max-width: 560px;
-  margin: 6px 0 14px;
+  margin: 14px 0 0;
   font-size: var(--fs-meta);
   line-height: 1.6;
 }
