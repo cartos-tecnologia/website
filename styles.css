@@ -1009,13 +1009,6 @@ p {
   line-height: 1.7;
 }
 
-.valor-note {
-  margin: 12px 0 0;
-  color: var(--cg-muted);
-  font-size: var(--fs-meta);
-  line-height: 1.55;
-}
-
 .valor-pages {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
