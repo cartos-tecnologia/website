@@ -1609,6 +1609,29 @@ p {
     padding: 0 10px;
   }
 
+  .report-tab .tab-rest {
+    display: none;
+  }
+
+  .report-tab--s1::after,
+  .report-tab--s2::after {
+    content: " …";
+  }
+
+  #card-s1:checked ~ .report-tabs .report-tab--s1 .tab-rest,
+  #card-s1-src:checked ~ .report-tabs .report-tab--s1 .tab-rest,
+  #card-s2:checked ~ .report-tabs .report-tab--s2 .tab-rest,
+  #card-s2-src:checked ~ .report-tabs .report-tab--s2 .tab-rest {
+    display: inline;
+  }
+
+  #card-s1:checked ~ .report-tabs .report-tab--s1::after,
+  #card-s1-src:checked ~ .report-tabs .report-tab--s1::after,
+  #card-s2:checked ~ .report-tabs .report-tab--s2::after,
+  #card-s2-src:checked ~ .report-tabs .report-tab--s2::after {
+    content: none;
+  }
+
   .header-cta {
     padding: 9px 13px;
     font-size: var(--fs-meta);
