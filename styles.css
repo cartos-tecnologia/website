@@ -805,10 +805,6 @@ p {
 }
 
 .section-head {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.75fr);
-  align-items: end;
-  gap: 64px;
   margin-bottom: 52px;
 }
 
@@ -823,7 +819,8 @@ p {
 }
 
 .section-head > p {
-  margin: 0 0 4px;
+  max-width: 620px;
+  margin: 16px 0 0;
   color: var(--cg-muted);
   font-size: var(--fs-body);
   line-height: 1.7;
@@ -1304,16 +1301,6 @@ p {
 
   .source-bar {
     margin-top: 64px;
-  }
-
-  .section-head {
-    grid-template-columns: 1fr;
-    align-items: start;
-    gap: 18px;
-  }
-
-  .section-head > p {
-    max-width: 620px;
   }
 
   .feature {
