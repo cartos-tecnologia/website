@@ -1,4 +1,4 @@
-/* Carto brand tokens v2.0.0 — "Atlântico e Argila"
+/* Carto brand tokens v2.6.0 — "Atlântico e Argila"
    Sea blue primary, clay accent, sand paper, ink text.
    Import before the site CSS, or copy the custom properties. */
 
@@ -73,8 +73,10 @@
   --cg-tracking-wide: 0.08em;
 
   /* ---- Shape ---------------------------------------------------------- */
-  --cg-radius-sm: 8px;
-  --cg-radius-md: 12px;
-  --cg-radius-lg: 20px;
-  --cg-radius-full: 999px;
+  /* Sharp document plates: 2px everywhere (operator ruling 2026-12-19,
+     kit 2.6.0). No pill shapes on the site. */
+  --cg-radius-sm: 2px;
+  --cg-radius-md: 2px;
+  --cg-radius-lg: 2px;
+  --cg-radius-full: 999px; /* legacy; not used on site UI */
 }
