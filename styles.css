@@ -1613,10 +1613,6 @@ p {
     display: none;
   }
 
-  .report-flip {
-    border-radius: var(--radius);
-  }
-
   .report-tab--s1::after,
   .report-tab--s2::after {
     content: " …";
@@ -1656,6 +1652,10 @@ p {
 
   .report-card {
     padding: 26px 22px 22px;
+  }
+
+  .report-body p.report-check {
+    border-radius: var(--radius);
   }
 
   .report-top {
