@@ -1613,6 +1613,10 @@ p {
     display: none;
   }
 
+  .report-flip {
+    border-radius: var(--radius);
+  }
+
   .report-tab--s1::after,
   .report-tab--s2::after {
     content: " …";
