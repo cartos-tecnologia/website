@@ -3,7 +3,7 @@
   --serif: var(--cg-font-display);
   --sans: var(--cg-font-sans);
   --mono: var(--cg-font-mono);
-  --radius: 2px;
+  --radius: var(--cg-radius-md);
   --container: 1180px;
 
   /* Type scale: display hero + section heads + five steps. */
@@ -1191,7 +1191,7 @@ p {
   width: 5px;
   height: 5px;
   flex: none;
-  border-radius: 1px;
+  border-radius: var(--cg-radius-sm);
   background: var(--cg-accent);
   transform: translateY(-2px);
 }
@@ -1237,7 +1237,7 @@ p {
   width: 5px;
   height: 5px;
   flex: none;
-  border-radius: 1px;
+  border-radius: var(--cg-radius-sm);
   background: var(--cg-accent);
   transform: translateY(-2px);
 }

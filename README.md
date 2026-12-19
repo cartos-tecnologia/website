@@ -23,7 +23,7 @@ index.html          landing page
 contact.html        contact page
 styles.css          global styles
 assets/
-  carto-tokens.css  Carto brand tokens v2.0.0 (colors, fonts, scale)
+  carto-tokens.css  Carto brand tokens v2.6.0 (colors, fonts, scale, sharp 2px radius)
   carto-logo-horizontal.svg  header/footer logo lockup
   map-itirapina.svg regional map demo
   sp-locator.svg    São Paulo locator inset
@@ -34,6 +34,7 @@ assets/
   preco-diag-capa.png      #preco page card: Itirapina diagnóstico cover (page 1, 900x1272)
   preco-diag-secao.png     #preco page card: Itirapina diagnóstico p8 (mortalidade, 900x1272)
   preco-metodologia.png    #preco page card: Itirapina Metodologia p5 (conferências, 900x1272)
+  sources/sus.png, sinan.png, datasus.png, ibge.png, cnes.png  grayed logo marquee under the hero (72px tall, 2x of 32px display)
 ```
 
 The `preco-*.png` cards are rendered at 150 dpi from
@@ -58,4 +59,4 @@ python3 -m http.server 8000
 - `contact.html` has no form: contact is by e-mail (`mailto:` link).
 - `contato@cartografo.com.br` is a placeholder address.
 - Archivo (text), Newsreader (display) and JetBrains Mono (data/labels) load from Google Fonts, with system fallbacks.
-- Visual identity follows the Carto brand kit v2.0.0 ("Atlântico e Argila"); tokens are copied to `assets/carto-tokens.css`.
+- Visual identity follows the Carto brand kit v2.6.0 ("Atlântico e Argila"); tokens are copied to `assets/carto-tokens.css`. v2.6.0: sharp 2px radii, type-led hero, logo-marquee sources strip, `#preco` 42px value line.
