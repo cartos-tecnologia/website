@@ -29,11 +29,12 @@ Company site on `main` (plain static HTML + CSS, no build step, no JS):
 `contato.html`, shared `styles.css`. Brand assets (Cartos lockup, favicons,
 OG images) and tokens come from the Carto branding kit v3.0.5
 (`cartos-tecnologia/branding`); company copy follows
-`copy/company-positioning.md` v0.6 (approved) and the Carto product page
-follows the locked `copy/positioning-copy.md` (§3 meta). Contact e-mail is
-`contato@cartos.tec.br` (mailto, no form) and LinkedIn
+`copy/company-positioning.md` v0.6 (approved); `produtos/carto-ai.html`
+adapts the archived `carto-ai` site (locked `copy/positioning-copy.md`, scoped
+`assets/carto-ai.css`, Carto product OG `assets/og-image-carto.png`). Contact
+e-mail is `contato@cartos.tec.br` (mailto, no form) and LinkedIn
 `https://www.linkedin.com/company/cartos-tecnologia/` is the only social link.
 Pending inputs are tracked in issue #18 and hidden from the live pages until
 they land (no visible placeholders): phone/address, legal identity (razão
-social, CNPJ, endereço), founding/team facts, and the Carto product page body
-(#17). Blog section pending operator decisions (issue #19).
+social, CNPJ, endereço), founding/team facts. Blog section pending operator
+decisions (issue #19).
