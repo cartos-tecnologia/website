@@ -1,0 +1,82 @@
+/* Carto brand tokens v2.6.0 — "Atlântico e Argila"
+   Sea blue primary, clay accent, sand paper, ink text.
+   Import before the site CSS, or copy the custom properties. */
+
+:root {
+  /* ---- Brand palette -------------------------------------------------- */
+  --cg-primary: #1F4A6B;        /* Atlântico */
+  --cg-primary-dark: #163450;   /* Fossa */
+  --cg-primary-tint: #DCE4EC;   /* Maré clara */
+  --cg-accent: #B65C33;         /* Argila */
+  --cg-accent-dark: #7E3A1C;    /* Argila queimada */
+  --cg-accent-soft: #E9B392;    /* Barro claro */
+  --cg-ink: #142B36;            /* Tinta */
+  --cg-paper: #F2EBDD;          /* Areia */
+  --cg-surface: #FBF7EE;        /* Concha */
+  --cg-white: #FFFFFF;
+  --cg-mist: #E9E4D6;
+  --cg-map-bg: #E7E1D2;         /* Terra */
+  --cg-muted: #51626A;          /* Pedra */
+  --cg-muted-on-dark: #B4C6CC;  /* Névoa */
+  --cg-line: #D9D2C4;
+  --cg-line-strong: #BEB6A5;
+
+  /* ---- Data visualization -------------------------------------------- */
+  --cg-viz-1: #1F4A6B;
+  --cg-viz-2: #B65C33;
+  --cg-viz-3: #C99A3F;
+  --cg-viz-4: #4C8AA8;
+  --cg-viz-5: #7C5E6E;
+  --cg-viz-6: #6E7A7A;
+  --cg-viz-status-info: #1F4A6B;
+  --cg-viz-status-good: #5E6B34;
+  --cg-viz-status-warning: #C99A3F;
+  --cg-viz-status-critical: #A03A1E;
+
+  /* ---- Semantic ------------------------------------------------------- */
+  --cg-color-bg: var(--cg-paper);
+  --cg-color-surface: var(--cg-surface);
+  --cg-color-surface-alt: var(--cg-mist);
+  --cg-color-surface-dark: var(--cg-primary-dark);
+  --cg-color-text: var(--cg-ink);
+  --cg-color-text-muted: var(--cg-muted);
+  --cg-color-text-on-dark: var(--cg-paper);
+  --cg-color-text-muted-on-dark: var(--cg-muted-on-dark);
+  --cg-color-primary: var(--cg-primary);
+  --cg-color-primary-hover: var(--cg-primary-dark);
+  --cg-color-on-primary: var(--cg-surface);
+  --cg-color-accent: var(--cg-accent);
+  --cg-color-accent-text: var(--cg-accent-dark);
+  --cg-color-accent-on-dark: var(--cg-accent-soft);
+  --cg-color-border: var(--cg-line);
+  --cg-color-border-strong: var(--cg-line-strong);
+  --cg-color-focus: var(--cg-primary);
+
+  /* ---- Typography ----------------------------------------------------- */
+  --cg-font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --cg-font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cg-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --cg-text-xs: 0.75rem;    /* 12px — labels, map coordinates */
+  --cg-text-sm: 0.875rem;   /* 14px — captions, table meta */
+  --cg-text-base: 1rem;     /* 16px — body */
+  --cg-text-md: 1.125rem;   /* 18px — lead */
+  --cg-text-lg: 1.5rem;     /* 24px — h3 */
+  --cg-text-xl: 2rem;       /* 32px — h2 */
+  --cg-text-2xl: 2.625rem;  /* 42px — h1 */
+  --cg-text-3xl: 3.5rem;    /* 56px — display */
+
+  --cg-leading-tight: 1.08;
+  --cg-leading-snug: 1.25;
+  --cg-leading-body: 1.6;
+  --cg-tracking-tight: -0.015em;
+  --cg-tracking-wide: 0.08em;
+
+  /* ---- Shape ---------------------------------------------------------- */
+  /* Sharp document plates: 2px everywhere (operator ruling 2026-12-19,
+     kit 2.6.0). No pill shapes on the site. */
+  --cg-radius-sm: 2px;
+  --cg-radius-md: 2px;
+  --cg-radius-lg: 2px;
+  --cg-radius-full: 999px; /* legacy; not used on site UI */
+}
