@@ -19,6 +19,7 @@ import datetime as dt
 import html
 import re
 import shutil
+import struct
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -159,9 +160,130 @@ def load_posts(root: Path) -> list[dict]:
         meta, body = parse_frontmatter(path.read_text(encoding="utf-8"), path)
         md.reset()
         html_body = md.convert(body)
-        posts.append({**meta, "html": html_body})
+        assets_dir = posts_dir / meta["slug"]
+        html_body = process_post_images(html_body, assets_dir, path)
+        posts.append(
+            {**meta, "html": html_body, "assets": assets_dir if assets_dir.is_dir() else None}
+        )
     posts.sort(key=lambda p: (p["date_obj"], p["slug"]), reverse=True)
     return posts
+
+
+IMG_TAG_RE = re.compile(r"<img\b([^>]*?)/?>", re.S)
+ATTR_RE = re.compile(r'([a-zA-Z_:][-a-zA-Z0-9_:.]*)\s*=\s*"([^"]*)"')
+LOCAL_SKIP_PREFIXES = ("http://", "https://", "//", "data:", "/")
+
+
+def read_image_size(path: Path) -> tuple[int, int]:
+    """Return (width, height) for a local post image (svg, png, jpeg, gif)."""
+    suffix = path.suffix.lower()
+    if suffix == ".svg":
+        text = path.read_text(encoding="utf-8")
+        if re.search(r"<script\b", text, re.I):
+            raise BuildError(f"{path}: SVG must not contain scripts")
+        if re.search(r"(?:xlink:)?href\s*=\s*['\"]\s*(?:https?:)?//", text, re.I):
+            raise BuildError(f"{path}: SVG must be standalone (no external href references)")
+        try:
+            root = ET.fromstring(text)
+        except ET.ParseError as exc:
+            raise BuildError(f"{path}: SVG is not well-formed XML: {exc}") from exc
+
+        def num(value: str | None) -> float | None:
+            if not value:
+                return None
+            m = re.fullmatch(r"\s*([0-9]+(?:\.[0-9]+)?)\s*(?:px)?\s*", value)
+            return float(m.group(1)) if m else None
+
+        w = num(root.get("width"))
+        h = num(root.get("height"))
+        if w and h:
+            return max(1, round(w)), max(1, round(h))
+        view_box = root.get("viewBox")
+        if view_box:
+            parts = re.split(r"[\s,]+", view_box.strip())
+            if len(parts) == 4:
+                try:
+                    vw, vh = float(parts[2]), float(parts[3])
+                except ValueError:
+                    vw = vh = 0.0
+                if vw > 0 and vh > 0:
+                    return max(1, round(vw)), max(1, round(vh))
+        raise BuildError(f"{path}: SVG needs numeric width/height or viewBox for layout stability")
+    data = path.read_bytes()
+    if suffix == ".png":
+        if data[:8] != b"\x89PNG\r\n\x1a\n" or len(data) < 24:
+            raise BuildError(f"{path}: invalid PNG file")
+        w, h = struct.unpack(">II", data[16:24])
+        return w, h
+    if suffix in (".jpg", ".jpeg"):
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                h, w = struct.unpack(">HH", data[i + 5 : i + 9])
+                return w, h
+            if marker in (0xD8, 0xD9):
+                i += 2
+                continue
+            seg_len = struct.unpack(">H", data[i + 2 : i + 4])[0]
+            i += 2 + seg_len
+        raise BuildError(f"{path}: could not read JPEG dimensions")
+    if suffix == ".gif" and data[:6] in (b"GIF87a", b"GIF89a"):
+        w, h = struct.unpack("<HH", data[6:10])
+        return w, h
+    raise BuildError(f"{path}: unsupported image type (use svg, png, jpg or gif)")
+
+
+def process_post_images(html_body: str, assets_dir: Path, post_path: Path) -> str:
+    """Validate local post images, inject width/height and turn captions into figures."""
+    tokens: dict[str, dict] = {}
+
+    def repl(match: re.Match) -> str:
+        raw_attrs = match.group(1)
+        attrs = {k: html.unescape(v) for k, v in ATTR_RE.findall(raw_attrs)}
+        src = attrs.get("src", "")
+        alt = attrs.get("alt", "")
+        title = attrs.get("title", "")
+        size: tuple[int, int] | None = None
+        local = bool(src) and not src.startswith(LOCAL_SKIP_PREFIXES)
+        if local:
+            if not assets_dir.is_dir():
+                raise BuildError(
+                    f"{post_path}: image {src!r} referenced but "
+                    f"{assets_dir.name}/ asset directory is missing"
+                )
+            candidate = (assets_dir / src).resolve()
+            if not candidate.is_relative_to(assets_dir.resolve()) or not candidate.is_file():
+                raise BuildError(f"{post_path}: image {src!r} not found in {assets_dir.name}/")
+            if not alt.strip():
+                raise BuildError(f"{post_path}: image {src!r} needs alt text in markdown")
+            size = read_image_size(candidate)
+        parts = [f'src="{html.escape(src)}"', f'alt="{html.escape(alt)}"']
+        if size:
+            parts += [f'width="{size[0]}"', f'height="{size[1]}"']
+        img = "<img " + " ".join(parts) + ">"
+        img_title = img[:-1] + f' title="{html.escape(title)}">' if title else img
+        token = f"\x00IMG{len(tokens)}\x00"
+        tokens[token] = {"img": img, "img_title": img_title, "caption": title}
+        return token
+
+    out = IMG_TAG_RE.sub(repl, html_body)
+    for token, info in tokens.items():
+        replacement = info["img_title"]
+        if info["caption"]:
+            figure = (
+                f'<figure class="post-figure">{info["img"]}'
+                f'<figcaption>{html.escape(info["caption"])}</figcaption></figure>'
+            )
+            pattern = re.compile(r"<p>\s*" + re.escape(token) + r"\s*</p>")
+            out, count = pattern.subn(lambda _m: figure, out, count=1)
+            if count:
+                continue
+        out = out.replace(token, replacement)
+    return out
 
 
 # ---- shell (company header/footer reused from index.html) -----------------
@@ -488,6 +610,8 @@ def build(root: Path, out: Path) -> None:
     for post in posts:
         post_dir = blog_dir / post["slug"]
         post_dir.mkdir()
+        if post["assets"]:
+            shutil.copytree(post["assets"], post_dir, dirs_exist_ok=True)
         (post_dir / "index.html").write_text(
             render_page(
                 shell=shell,

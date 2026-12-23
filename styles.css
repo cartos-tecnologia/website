@@ -613,11 +613,28 @@ main {
 }
 
 .post-body img {
-  width: 100%;
+  display: block;
+  max-width: 100%;
   height: auto;
   border: 1px solid var(--cg-color-border);
   border-radius: var(--cg-radius-md);
   background: var(--cg-color-surface);
+}
+
+.post-figure {
+  margin: 1.6em 0 0;
+}
+
+.post-figure img {
+  margin: 0;
+}
+
+.post-figure figcaption {
+  margin-top: 10px;
+  font-family: var(--sans);
+  font-size: var(--cg-text-xs);
+  line-height: var(--cg-leading-snug);
+  color: var(--cg-muted);
 }
 
 .post-body hr {

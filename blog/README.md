@@ -36,6 +36,47 @@ Frontmatter fields:
 
 Missing or invalid fields fail the build with an error naming the file.
 
+## Images and charts
+
+A post can ship its own image files in a directory next to the Markdown file,
+named after the slug:
+
+```
+blog/posts/meu-post.md
+blog/posts/meu-post/grafico.svg
+blog/posts/meu-post/mapa.png
+```
+
+Reference them in the Markdown body with a relative path (the build copies the
+directory into the post URL, so `grafico.svg` resolves to
+`/blog/meu-post/grafico.svg`):
+
+```markdown
+![Descrição do gráfico para leitores de tela](grafico.svg)
+
+![Nascidos vivos por ano](nascidos.svg "Nascidos vivos em Itirapina, 2014–2025")
+```
+
+Rules:
+
+- `alt` text is required for local images (accessibility; fails the build if
+  empty).
+- The optional Markdown title (the quoted text after the path) becomes a
+  visible `<figcaption>` caption under the image when the image sits alone in
+  its paragraph.
+- The build reads the file dimensions and adds `width`/`height` attributes so
+  the page reserves space and does not shift while loading; CSS keeps images
+  responsive (`max-width: 100%; height: auto`) at every viewport, including
+  390px.
+- Supported formats: SVG, PNG, JPEG, GIF. Prefer SVG for charts when it is
+  standalone (no external images, fonts, `<script>` or remote `href`; convert
+  text to paths or use a generic/system font stack). Otherwise use PNG.
+- Missing files, an empty `alt`, an unsupported format or an SVG without
+  dimensions / with external references fail the build with an error naming
+  the post file.
+- Images must live under `blog/posts/<slug>/`; the build copies that directory
+  only, so nothing else from `blog/posts/` ends up in the artifact.
+
 ## What the build does
 
 `python3 tools/build_blog.py --out _site` (requires `Markdown==3.7`, see
@@ -46,7 +87,8 @@ Missing or invalid fields fail the build with an error naming the file.
 - injects the `Blog` nav entry (header and footer) right after `Produtos` on
   every company page;
 - renders each post to `_site/blog/<slug>/index.html` with the company header
-  and footer, the post H1, the date, the body and a link back to the blog;
+  and footer, the post H1, the date, the body and a link back to the blog,
+  copying `blog/posts/<slug>/` alongside it for post images;
 - writes the blog index at `_site/blog/index.html` (newest first; shows a plain
   message when there are no posts);
 - writes the Atom feed `_site/blog/feed.xml` and the site-wide
