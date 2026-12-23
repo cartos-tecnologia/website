@@ -244,13 +244,14 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 13px 22px;
+  min-height: 44px;
+  padding: 15px 26px;
   border: 1px solid var(--cg-color-primary);
   border-radius: var(--cg-radius-sm);
   background: var(--cg-color-primary);
   color: var(--cg-color-on-primary);
   font-family: var(--sans);
-  font-size: var(--cg-text-sm);
+  font-size: var(--cg-text-base);
   font-weight: 500;
   transition: background 0.15s ease, border-color 0.15s ease;
 }
@@ -261,8 +262,9 @@ main {
 }
 
 .button--small {
-  padding: 9px 16px;
-  font-size: var(--cg-text-xs);
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: var(--cg-text-sm);
 }
 
 .header-cta {
@@ -393,6 +395,14 @@ main {
   justify-self: start;
 }
 
+/* Contact channels: the address and the social link are the point of the page. */
+.fact-list--contact li > .text-link {
+  font-size: var(--cg-text-lg);
+  font-weight: 600;
+  line-height: var(--cg-leading-snug);
+  padding-bottom: 2px;
+}
+
 .fact-list dt,
 .fact-list .fact-label {
   font-family: var(--mono);
@@ -475,6 +485,12 @@ main {
 
 .footer-col a:hover {
   color: var(--cg-ink);
+}
+
+/* Contact column reads a step larger than nav and legal lines. */
+.footer-col--contact a {
+  font-size: var(--cg-text-base);
+  font-weight: 500;
 }
 
 .footer-legal {
