@@ -14,10 +14,11 @@ training on AI applications. Public copy is in Brazilian Portuguese (pt-BR).
 
 ## Hosting
 
-GitHub Pages serves `main` at `https://cartos.tec.br` (`CNAME`, HTTPS
-enforced) since 2026-12-23; source branch is `main`. `carto-ai` is kept as a
-reference/archive branch (not served, no separate hosting); Carto gets its own
-product page on the company site.
+GitHub Pages serves the built site at `https://cartos.tec.br` (`CNAME`, HTTPS
+enforced). Pages source is **GitHub Actions**: `.github/workflows/pages.yml`
+runs `tools/build_blog.py` and deploys the `_site` artifact (no generated HTML
+committed; `main` source branch is not served directly). `carto-ai` is kept as
+a reference/archive branch (not served).
 
 ## Status
 
@@ -35,6 +36,15 @@ adapts the archived `carto-ai` site (locked `copy/positioning-copy.md`, scoped
 e-mail is `contato@cartos.tec.br` (mailto, no form) and LinkedIn
 `https://www.linkedin.com/company/cartos-tecnologia/` is the only social link.
 Pending inputs are tracked in issue #18 and hidden from the live pages until
-they land (no visible placeholders): phone/address, legal identity (razão
-social, CNPJ, endereço), founding/team facts. Blog section pending operator
-decisions (issue #19).
+they land (no visible placeholders): legal identity (razão social, CNPJ,
+endereço) and founding/team facts; phone/address ruled out of the site.
+
+## Blog
+
+Markdown posts in `blog/posts/<slug>.md` (frontmatter `title`, `description`,
+`date`, optional `author`); authoring guide in `blog/README.md`.
+`tools/build_blog.py` (Python stdlib + pinned `Markdown==3.7`) renders them to
+clean URLs `https://cartos.tec.br/blog/<slug>/`, generates `blog/index.html`,
+`blog/feed.xml` (Atom), `sitemap.xml`, the Blog nav entry and the landing
+"latest 3" section (hidden when there are no posts). Blog index/empty-state
+copy is a draft pending approval (issue #19).
