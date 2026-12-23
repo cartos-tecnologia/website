@@ -189,14 +189,6 @@ main {
   margin-bottom: clamp(32px, 4vw, 56px);
 }
 
-.eyebrow {
-  font-family: var(--mono);
-  font-size: var(--fs-meta);
-  letter-spacing: var(--cg-tracking-wide);
-  text-transform: uppercase;
-  color: var(--cg-color-accent-text);
-}
-
 .section-title {
   font-family: var(--serif);
   font-size: var(--fs-section);
@@ -380,14 +372,6 @@ main {
 }
 
 /* ---- Placeholder copy ------------------------------------------------- */
-
-.placeholder {
-  font-family: var(--mono);
-  font-size: var(--cg-text-sm);
-  color: var(--cg-muted);
-  border-left: 2px dashed var(--cg-color-border-strong);
-  padding-left: 12px;
-}
 
 .note {
   font-size: var(--cg-text-sm);
