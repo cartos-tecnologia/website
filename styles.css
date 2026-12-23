@@ -281,17 +281,6 @@ main {
   border: 0;
 }
 
-.button--ghost {
-  background: transparent;
-  border-color: var(--cg-color-border-strong);
-  color: var(--cg-ink);
-}
-
-.button--ghost:hover {
-  background: var(--cg-color-surface);
-  border-color: var(--cg-ink);
-}
-
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -372,11 +361,6 @@ main {
 }
 
 /* ---- Placeholder copy ------------------------------------------------- */
-
-.note {
-  font-size: var(--cg-text-sm);
-  color: var(--cg-muted);
-}
 
 /* ---- Two-column info block ------------------------------------------- */
 
