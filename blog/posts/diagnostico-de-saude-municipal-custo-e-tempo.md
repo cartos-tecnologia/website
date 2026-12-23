@@ -26,6 +26,32 @@ O custo de um analista varia de secretaria para secretaria. O preço por seção
 do Carto vale para as seções que o Carto já oferece. Seções sob medida são
 orçadas à parte.
 
+## O que tem dentro do documento
+
+Exemplo: seções do diagnóstico de saúde de Itirapina (SP), amostra do Carto,
+com a fonte de cada número.
+
+### Dengue
+
+Em 2024, Itirapina registrou 1.255 notificações de dengue, 78% acima das 707 de
+2015. A onda de 2024 veio mais tarde e mais alta: o pico foi em maio (semana
+epidemiológica 20, 146 notificações), contra março em 2015 (semana
+epidemiológica 10, 73). Em 2025 foram 305 notificações, contra 13 em 2016.
+
+![Curvas semanais de notificações de dengue de residentes em Itirapina em 2015, 2024 e 2025, semanas epidemiológicas 1 a 53: pico de 146 em 2024 (semana epidemiológica 20), 73 em 2015 (semana epidemiológica 10) e 36 em 2025 (semana epidemiológica 17).](dengue-semanal-itirapina.png "Fonte: SINAN/DATASUS (microdados), 2015, 2024 e 2025: notificações de dengue de residentes em Itirapina por semana epidemiológica.")
+
+### Nascidos vivos
+
+Os nascidos vivos de mães residentes em Itirapina caíram 32% em onze anos: 178
+em 2014, 121 em 2025, 57 nascidos vivos a menos por ano. Em 2022, dos 157
+nascidos vivos de mães residentes, 116 nasceram em Rio Claro, 36 em São Carlos
+e 3 em Itirapina.
+
+![Série histórica de nascidos vivos de mães residentes em Itirapina, 2014 a 2025: 178, 147, 153, 171, 178, 161, 159, 162, 157, 135, 120, 121. Eixo vertical começa em zero.](nascidos-vivos-itirapina.png "Fonte: SINASC/DATASUS (TabNet), 2014–2025: nascidos vivos de mães residentes em Itirapina (SP).")
+
+O documento final reúne as seções que a sua equipe escolher. Veja o exemplo na
+[página do Carto](/produtos/carto-ai.html#demonstracao).
+
 ## Como o Carto faz o diagnóstico
 
 O Carto é a IA que pesquisa, organiza os dados e redige o diagnóstico de saúde,
@@ -51,3 +77,5 @@ Acesso em 17 de dezembro de 2026.
   http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvsp.def
 - DATASUS. Transferência de Arquivos (microdados de SINAN, SIM, SIH e CNES):
   https://datasus.saude.gov.br/transferencia-de-arquivos/
+- Amostra do diagnóstico de saúde de Itirapina (SP), dados coletados em 17 de
+  dezembro de 2026: https://cartos.tec.br/produtos/carto-ai.html#demonstracao
