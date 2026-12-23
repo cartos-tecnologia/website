@@ -52,6 +52,13 @@ EXCLUDE = {
 STATIC_FILES = ["index.html", "produtos.html", "sobre.html", "contato.html", "styles.css", "CNAME"]
 STATIC_DIRS = ["assets", "produtos"]
 HTML_PAGES = ["index.html", "produtos.html", "sobre.html", "contato.html", "produtos/carto-ai.html"]
+PAGE_CURRENT = {
+    "index.html": "inicio",
+    "produtos.html": "produtos",
+    "produtos/carto-ai.html": "produtos",
+    "sobre.html": "sobre",
+    "contato.html": "contato",
+}
 
 MONTHS_PT = [
     "janeiro",
@@ -437,7 +444,7 @@ def process_static_pages(out: Path, shell: tuple[str, str], posts: list[dict]) -
         path = out / page
         text = path.read_text(encoding="utf-8")
         prefix = "../" if page.startswith("produtos/") else ""
-        header, footer = make_header_footer(shell, prefix, "")
+        header, footer = make_header_footer(shell, prefix, PAGE_CURRENT[page])
         text = re.sub(r"  <header class=\"site-header\">.*?</header>", lambda _: header, text, count=1, flags=re.S)
         text = re.sub(r"  <footer class=\"site-footer\">.*?</footer>", lambda _: footer, text, count=1, flags=re.S)
         if page == "index.html":
