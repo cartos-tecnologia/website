@@ -23,5 +23,11 @@ the company site.
 ## Status
 
 Repo migrated 2026-12-23: Carto AI site moved to `carto-ai`, `main` cleaned for
-the company website. Company site pages not built yet (stack, copy and brand
-pending).
+the company website.
+
+Company site scaffold on `main` (plain static HTML + CSS, no build step, no
+JS): `index.html`, `produtos.html`, `produtos/carto-ai.html`,
+`quem-somos.html`, `contato.html`, shared `styles.css`, brand tokens in
+`assets/cartos-tokens.css`. Public copy, Cartos lockup/favicon/OG and
+contact/legal data are explicit placeholders pending operator and branding
+inputs; Pages source stays on `carto-ai` until the site ships.
