@@ -3,3 +3,8 @@ Thumbs.db
 *.log
 .vscode/
 .idea/
+
+# internal agent state — never tracked
+AGENTS.md
+lead/
+assistants/
