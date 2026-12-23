@@ -124,10 +124,13 @@ p {
   color: var(--cg-ink);
 }
 
-.brand-mark {
-  width: 28px;
-  height: 28px;
-  flex: none;
+.brand-logo {
+  width: auto;
+  height: 40px;
+}
+
+.brand-logo--footer {
+  height: 32px;
 }
 
 .site-nav ul {
