@@ -32,7 +32,8 @@ OG image) and tokens come from the Carto branding kit v3.0.1
 `copy/company-positioning.md` v0.2 (approved). Contact e-mail is
 `contato@cartos.tec.br` (mailto, no form) and LinkedIn
 `https://www.linkedin.com/company/cartos-tecnologia/` is the only social link.
-Still placeholders pending operator/branding inputs: phone/address, legal
-identity (razão social, CNPJ, endereço), founding/team facts, meta descriptions
-without a deck line, and the Carto product page body. Blog section pending
-operator decisions (issue #19).
+Pending inputs are tracked in issue #18 and hidden from the live pages until
+they land (no visible placeholders): phone/address, legal identity (razão
+social, CNPJ, endereço), founding/team facts, meta descriptions without a deck
+line, and the Carto product page body (#17). Blog section pending operator
+decisions (issue #19).
