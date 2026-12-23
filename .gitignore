@@ -8,3 +8,6 @@ Thumbs.db
 AGENTS.md
 lead/
 assistants/
+
+# build artifact
+_site/
