@@ -240,15 +240,16 @@ def render_page(
         f'  <meta property="og:title" content="{esc(og_title)}">\n'
         f'  <meta property="og:description" content="{esc(description)}">\n'
         f'  <meta property="og:url" content="{esc(og_url)}">\n'
+        f'  <link rel="canonical" href="{esc(og_url)}">\n'
         f'  <meta property="og:image" content="{OG_IMAGE}">\n'
         '  <meta property="og:image:width" content="1200">\n'
         '  <meta property="og:image:height" content="630">\n'
-        f'  <meta property="og:image:alt" content="{SITE_NAME}">\n'
+        f'  <meta property="og:image:alt" content="{esc(og_title)}">\n'
         '  <meta name="twitter:card" content="summary_large_image">\n'
         f'  <meta name="twitter:title" content="{esc(og_title)}">\n'
         f'  <meta name="twitter:description" content="{esc(description)}">\n'
         f'  <meta name="twitter:image" content="{OG_IMAGE}">\n'
-        f'  <meta name="twitter:image:alt" content="{SITE_NAME}">\n'
+        f'  <meta name="twitter:image:alt" content="{esc(og_title)}">\n'
         f'  <link rel="icon" href="{prefix}assets/cartos-favicon.svg" type="image/svg+xml">\n'
         f'  <link rel="icon" type="image/png" sizes="16x16" href="{prefix}assets/cartos-favicon-16.png">\n'
         f'  <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/cartos-favicon-32.png">\n'
@@ -489,6 +490,7 @@ def build(root: Path, out: Path) -> None:
                 description=post["description"],
                 og_type="article",
                 og_url=f'{SITE_URL}/blog/{post["slug"]}/',
+                og_title=post["title"],
                 main_html=render_post_main(post),
             ),
             encoding="utf-8",
